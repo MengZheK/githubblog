@@ -6,7 +6,7 @@ description: "手术"
 tag: 生活
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/211117.html">原文地址：https://robostkang.cc/211117.html </a>
 </h6>                           
 
@@ -34,7 +34,7 @@ tag: 生活
 
 ### 2、为什么会选择中山大学中山眼科中心 ？        
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/2021-11-28_120027.jpg" width="100%" height="auto" alt="photos"/>              
+<img src="/images/posts/72a78c0b778c2207a998.webp" width="100%" height="auto" alt="photos"/>              
 
 隔了段时间后，去珠海出完差，返程的时候要经过广州，就盘算着去**中山大学中山眼科中心**检查一下，就在微信公众号里挂了号，去的是老院区，建筑第一眼看上去比较破旧，空间比较局促，只有三栋楼。        
 
@@ -52,14 +52,14 @@ tag: 生活
 
 **PS：**附上全国排名前五的眼科医院：         
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/8.jpg" width="100%" height="auto" alt="photos"/>           
+<img src="/images/posts/5d3da97fc23c6ab64e53.webp" width="100%" height="auto" alt="photos"/>           
 
 ### 3、前期检查及医生的选择          
 
 - 前期的检查项目清单：         
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/5.jpg" width="100%" height="auto" alt="photos"/>           
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/6.jpg" width="100%" height="auto" alt="photos"/>           
+<img src="/images/posts/2acf74c0e756ebffa4e3.webp" width="100%" height="auto" alt="photos"/>           
+<img src="/images/posts/99ba7f9f001e5c67a324.webp" width="100%" height="auto" alt="photos"/>           
 
 - 医生的选择：          
 
@@ -83,14 +83,14 @@ tag: 生活
 
 建议手机下载 **中山眼科中心 APP**，挂号缴费住院很方便。         
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/app.jpg" width="100%" height="auto" alt="photos"/>          
+<img src="/images/posts/62efcab60969fd54dc54.webp" width="100%" height="auto" alt="photos"/>          
 
 **PS：**下面是我画的手术住院流程：我是用 <a href="https://www.processon.com/i/5c19ca49e4b0e83682e60aef" target="_blank">ProcessOn</a>  画的，很好用的一个免费在线流程图思维导图软件。           
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/1.png" width="100%" height="auto" alt="photos"/>           
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/2.png" width="100%" height="auto" alt="photos"/>        
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/3.png" width="100%" height="auto" alt="photos"/>         
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/4.png" width="100%" height="auto" alt="photos"/>     
+<img src="/images/posts/0c06068e9f0eceb32b41.webp" width="100%" height="auto" alt="photos"/>           
+<img src="/images/posts/8a33cfd3ab28894da05c.webp" width="100%" height="auto" alt="photos"/>        
+<img src="/images/posts/fafaa4609c522d0942d6.webp" width="100%" height="auto" alt="photos"/>         
+<img src="/images/posts/1927e1f5ff85e3064349.webp" width="100%" height="auto" alt="photos"/>     
 
 
 ### 5、手术后复查及注意事项          
@@ -108,7 +108,7 @@ tag: 生活
 
 以下是我这次手术所花费的费用，供参考：           
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211117/2021-11-26_233620.jpg" width="100%" height="auto" alt="photos"/>           
+<img src="/images/posts/9bbe445226470e748fdf.webp" width="100%" height="auto" alt="photos"/>           
 
 ### 7、个人手术前后效果对比           
 

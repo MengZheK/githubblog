@@ -6,7 +6,7 @@ description: 科技、生活、音乐、人生
 avatarTitle: RobotKang
 # 头像里面的描述
 avatarDesc: 机器人赛事
-url: "https://robotkang.cc"
+url: "https://robotedu.cc"
 
 # Comment
 comment:
@@ -70,12 +70,9 @@ nav:
     
 
 # Pagination
-gems: [jekyll-paginate]
+plugins: [jekyll-paginate]
 paginate: 20
 paginate_path: "page/:num/"
 
-future: true
-
-
-
-
+future: false
+messages_api: "https://messages.robotedu.cc/messages"

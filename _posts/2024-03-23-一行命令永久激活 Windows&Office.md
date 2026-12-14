@@ -6,7 +6,7 @@ description: "Windows"
 tag: 技术
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/24323.html">原文地址：https://robotkang.cc/24323.html </a>
 </h6>                           
         
@@ -21,9 +21,9 @@ tag: 技术
 
 
 
-<a href="https://robotkang.cc/donation/"><img style="border: 0px" src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/20240324142626.png"/></a>
-<a href="https://robotkang.cc/donation/"><img style="border: 0px" src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/20240324142711.png"/></a>
-<a href="https://robotkang.cc/donation/"><img style="border: 0px" src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/20240324142902.png"/></a>   
+<a href="https://robotkang.cc/donation/"><img style="border: 0px" src="/images/posts/1141b5534d57f8d679c2.webp"/></a>
+<a href="https://robotkang.cc/donation/"><img style="border: 0px" src="/images/posts/533ba50be01488952def.webp"/></a>
+<a href="https://robotkang.cc/donation/"><img style="border: 0px" src="/images/posts/1d5054b5e1a1caac40a2.webp"/></a>   
 
 
                  

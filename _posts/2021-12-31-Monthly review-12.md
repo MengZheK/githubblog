@@ -20,11 +20,11 @@ tag: 总结
 </script>
 
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/211231.html">原文地址：https://robostkang.cc/211231.html </a>
 </h6>                           
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/d67875c38c983988fc6c8de3865ac219.png" width="40%" height="40%" alt="photos"/>     
+<img src="/images/posts/5fdfd5acba901b198c0a.webp" width="40%" height="40%" alt="photos"/>     
 
 ### 这是我一生中最勇敢的瞬间           
 

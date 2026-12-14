@@ -6,11 +6,11 @@ description: "工作"
 tag: 工作
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/20110.html">原文地址：https://robotkang.cc/20110.html </a>
 </h6>    
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20200110/yuque01.jpg" width="948" height="380" alt="photos"/>                     
+<img src="/images/posts/a8b84f1949d354a6590c.webp" width="948" height="380" alt="photos"/>                     
 
 在工作中，现在做常用得文档工具是语雀，画图工具是 <a href="https://www.processon.com/i/5c19ca49e4b0e83682e60aef" target="_blank" style="text-decoration:none" > ProcessOn </a> 😉               
 
@@ -36,11 +36,11 @@ tag: 工作
 
 点击语雀文档工具栏插入按钮，选择 ProcessOn，或者输入Ctrl(Command)+/ProcessOn ，插入 ProcessOn 卡片。       
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20200110/yuque02.jpg" width="714" height="74" alt="photos"/>                   
+<img src="/images/posts/98a5ed2e68c41efc7965.webp" width="714" height="74" alt="photos"/>                   
 
 复制粘贴 ProcessOn 文件嵌入到其他站点的代码，点击「确定」       
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20200110/yuque03.gif" width="491" height="282" alt="photos"/>                 
+<img src="/images/posts/a322f9f5de334c29fd67.gif" width="491" height="282" alt="photos"/>                 
 
 
 ProcessOn 文件就嵌进来啦~          
@@ -51,11 +51,11 @@ ProcessOn 文件就嵌进来啦~
 
 ProcessOn 可以用来绘制流程图、思维导图、原型图、UML 和网络拓扑图等等内容，平台上还提供海量模板任君采撷~         
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20200110/yuque04.gif" width="671" height="340" alt="photos"/>               
+<img src="/images/posts/e0de0ca5f8a37a76cdb2.gif" width="671" height="340" alt="photos"/>               
 
 这样漂亮的流程图都可以用 ProcessOn 轻松绘制👇👇👇        
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20200110/yuque05.png" width="630" height="614" alt="photos"/>               
+<img src="/images/posts/c16de1fca36a4949900c.webp" width="630" height="614" alt="photos"/>               
 
 相信无论对产品经理、软件工程师、运营工作者还有高校师生，这都将是一次生产力的极大飞跃~      
 

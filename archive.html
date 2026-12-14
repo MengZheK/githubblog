@@ -1,12 +1,14 @@
 ---
 layout: page
-title : 文章
-header : 所有文章
-group: navigation
+title: 文章归档
 ---
-{% include JB/setup %}
-
-{% assign posts_collate = site.posts %}
-<div class="page card">
-{% include JB/posts_collate %}
-</div>
+{% assign pins = site.posts | where: 'pinned', true %}
+{% assign normal = site.posts | where_exp: 'p', 'p.pinned != true' %}
+{% assign ordered = pins | concat: normal %}
+{% for post in ordered %}
+  {% assign year = post.date | date: "%Y" %}
+  {% if post.pinned %}{% assign year = "置顶" %}{% endif %}
+  {% if year != previous %}<h2>{{ year }}</h2>{% endif %}
+  {% assign previous = year %}
+  <a class="entry" href="{{ post.url }}"><span>{% unless post.pinned %}{{ post.date | date: "%m-%d" }}{% endunless %}</span>{{ post.title | escape }}</a>
+{% endfor %}

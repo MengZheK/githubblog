@@ -6,11 +6,11 @@ description: "地理中国"
 tag: 地理中国
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/21328.html">原文地址：https://robotkang.cc/21328.html </a>
 </h6>    
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20200110/yuque01.jpg" width="948" height="380" alt="photos"/>                     
+<img src="/images/posts/a8b84f1949d354a6590c.webp" width="948" height="380" alt="photos"/>                     
 
  
 春告鸟，夏鸣蝉，秋落叶，冬吹雪。四时的景致映衬着日本人移民“满洲”的梦。自从九一八事变之后，日本帝国主义强力掀起了向中国东北武装移民的高潮，企图不止从经济上，更从人口上殖民东北地区。若日本有充足的时间完成这一计划，世界历史或将因此改写。              

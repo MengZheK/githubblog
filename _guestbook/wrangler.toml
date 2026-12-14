@@ -1,0 +1,12 @@
+name = "robotkang-messages"
+main = "worker.js"
+compatibility_date = "2025-05-01"
+workers_dev = true
+
+[[durable_objects.bindings]]
+name = "BOARD"
+class_name = "Board"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Board"]

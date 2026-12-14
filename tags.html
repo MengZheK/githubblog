@@ -1,26 +1,15 @@
 ---
 layout: page
-title: 
-header: 根据快速导航到相应的文章
-group: navigation
+title: 标签
 ---
-
-{% include JB/setup %}
-
-<ul class="tag_box inline">
-  {% assign tags_list = site.tags %}  
-  {% include JB/tags_list %}
-</ul>
-
-<div class = "card">
-{% for tag in site.tags %} 
-
-  <h3 id="{{ tag[0] }}-ref">{{ tag[0] }}</h3>
-  <ul>
-    {% assign pages_list = tag[1] %}  
-    {% include JB/pages_list %}
-  </ul>
-
-
-{% endfor %}
+<div class="tags">
+  {% for tag in site.tags %}
+    <a href="#{{ tag[0] | escape }}-ref">{{ tag[0] }} · {{ tag[1].size }}</a>
+  {% endfor %}
 </div>
+{% for tag in site.tags %}
+  <h2 id="{{ tag[0] | escape }}-ref">{{ tag[0] }}</h2>
+  {% for post in tag[1] %}
+    <a class="entry" href="{{ post.url }}">{{ post.title | escape }}</a>
+  {% endfor %}
+{% endfor %}

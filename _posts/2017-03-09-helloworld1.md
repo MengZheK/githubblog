@@ -5,10 +5,10 @@ date: 2017-03-10
 tag: 生活
 ---
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/17310.html">原文地址：https://robotkang.cc/17310.html</a>
 </h6>
- ![hello world](https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/2017-03-09.jpg)
+ ![hello world](/images/posts/b1774040b121d6f12849.webp)
 
 
 

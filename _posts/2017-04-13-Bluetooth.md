@@ -7,7 +7,7 @@ tag: 技术
 ---   
 
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/17413.html">原文地址：https://robotkang.cc/17413.html</a>
 </h6>
 ## 蓝牙HC05模块探究-设置AT指令
@@ -24,7 +24,7 @@ tag: 技术
 > GND:模块供电负极          
 
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/%E8%93%9D%E7%89%99/7.png" width="380" height="230" alt="photos"/>
+<img src="/images/posts/d0f1f589db061db1c6d4.webp" width="380" height="230" alt="photos"/>
 
 
 
@@ -60,7 +60,7 @@ tag: 技术
     要设置蓝牙AT指令，必须让AT引脚置高(接高电平)，然后接上蓝牙模块，当蓝牙模块state灯变为慢闪，则表明已经进入AT模式。（j将蓝牙模块与转串口模块对插，用跳线将AT对应的引脚接VCC）这时候将转串口模块接入电脑，打开超级终端或者串口调试助手便可以开始设置AT模式。        
     打开串口调试助手，测试AT指令，找到相应串口号后，注意两点，`1、设置AT模式的波特率为38400 ``2、输入指令后加上回车后换行，发送后返回OK.`     
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/%E8%93%9D%E7%89%99/6.png" width="420" height="250" alt="photos"/>
+<img src="/images/posts/693c398761dfcd363a9d.webp" width="420" height="250" alt="photos"/>
 
     *下面来设置模块为从机模式，依次输入指令:*  
 
@@ -147,7 +147,7 @@ tag: 技术
 ### 附表：
 
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/%E8%93%9D%E7%89%99/5.png" width="680" height="430" alt="photos"/>
+<img src="/images/posts/790706bbe7950d977f13.webp" width="680" height="430" alt="photos"/>
 
 
 ----------

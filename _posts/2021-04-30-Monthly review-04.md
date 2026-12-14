@@ -6,7 +6,7 @@ description: "月度总结"
 tag: 总结
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/21430.html">原文地址：https://robostkang.cc/21430.html </a>
 </h6>                           
 
@@ -27,7 +27,7 @@ tag: 总结
  
 这个月成就最大的一件事就是完成了每天锻炼身体的目标，这是自去年锻炼一整月成功减重后的再次实行，我觉得每年应该给自己定一个锻炼月，不为别的，就是告诉自己身体健康是最重要的，自律，健康。          
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/2021-08-04_202423.jpg" width="586" height="374" alt="photos"/>                   
+<img src="/images/posts/eae30c4d37016c423e94.webp" width="586" height="374" alt="photos"/>                   
 
 ### 南科大开放日 🏫          
 

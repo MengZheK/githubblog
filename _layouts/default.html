@@ -1,83 +1,28 @@
 <!DOCTYPE html>
-<html>
-
-  {% include head.html %}
-
-  <body style="height:1000px;">
-
-  
-
-    <span class="mobile btn-mobile-menu">        
-      <div class="nav_container">
-         <nav class="nav-menu-item" style = "float:right">
-            <i class="nav-menu-item">
-              <a href="/#blog" title="{{site.blog_button.description}}" class="blog-button">  {{site.blog_button.title}}
-              </a>
-            </i>
-            {% for item in site.nav %}
-                <i class="nav-menu-item">
-
-                  <a href="{{item.url}}" title="{{item.description}}" class="btn-mobile-menu__icon">
-                      {{item.title}}
-                  </a>
-                </i>
-            {% endfor %}
-          </nav>
-      </div>
-    </span>
-
-
-    {% include side-panel.html %}
-
-    <div class="content-wrapper">
-        <div class="content-wrapper__inner">
-            {{ content }}
-            {% if site.data.social.valine_comment.enable and page.comments == true %}
-        <div id="comments"></div>
+<html lang="zh-CN">
+{% include head.html %}
+<body class="{% if page.url == '/' %}home{% else %}reading{% endif %}">
+  {% include side-panel.html %}
+  <main>
+    <div class="content">
+      <div class="tools">
+        {% if page.home %}
+          <h2>最新文章</h2>
+          <label><i class="lens"></i><input id="search" type="search" aria-label="搜索文章" placeholder="搜索文章或标签"></label>
+        {% else %}
+          <a href="/#blog">← 返回主页</a>
         {% endif %}
-    {% include footer.html %}
-        </div>
-    {% include scripts.html %}
+        <button id="theme" aria-label="切换夜间模式">☾</button>
+      </div>
+      {{ content }}
+      {% if page.layout == 'post' %}
+        {% include messages.html %}
+      {% endif %}
+      <footer class="credit">© {{ site.title }} {{ site.time | date: '%Y' }} <a href="/feed.xml">RSS ↗</a></footer>
     </div>
-    
-    {% include external.html %}
-    
-
-<!--博客鼠标点击显示文字JS特效代码 -->
-
-<script type="text/javascript">
-
-var a_idx = 0;
-jQuery(document).ready(function($) {
- $("body").click(function(e) {
- var a = new Array("富强", "民主", "文明", "和谐", "自由", "平等", "公正" ,"法治", "爱国", "敬业", "诚信", "友善");
- var $i = $("<span/>").text(a[a_idx]);
- a_idx = (a_idx + 1) % a.length;
- var x = e.pageX,
- y = e.pageY;
- $i.css({
- "z-index": 999999999999999999999999999999999999999999999999999999999999999999999,
- "top": y - 20,
- "left": x,
- "position": "absolute",
- "font-weight": "bold",
- "color": "#ff6651"
- });
- $("body").append($i);
- $i.animate({
- "top": y - 180,
- "opacity": 0
- },
- 1500,
- function() {
- $i.remove();
- });
- });
-});
-</script>
-
-
-
+  </main>
+  <script src="/js/valley.js"></script>
+  {% if page.layout == "post" %}<script src="/js/reader.js"></script>{% endif %}
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
-
 </html>

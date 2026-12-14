@@ -6,7 +6,7 @@ description: "月度总结"
 tag: 总结
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/20831.html">原文地址：https://robotkang.cc/20831.html </a>
 </h6>                    
 
@@ -26,7 +26,7 @@ PS：外甥最后还是没有出省读大学，去了呼伦贝儿学院，旅游
 
 **附：**离家时候的火烧云，beautiful.           
 
-<a href="http://p.comworld.club/?aff=Q" target="_blank"><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/20200831.jpg" width="804" height="445" alt="photos"/></a>                                
+<a href="http://p.comworld.club/?aff=Q" target="_blank"><img src="/images/posts/2051b332c8e5bb27e198.webp" width="804" height="445" alt="photos"/></a>                                
 
 
 ### 独居生活           

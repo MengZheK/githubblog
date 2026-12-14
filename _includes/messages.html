@@ -1,0 +1,16 @@
+<div id="messages" data-page="{{ page.url | escape }}" data-api="{{ site.messages_api | escape }}">
+  <h2>{% if page.layout == 'post' %}文章留言{% else %}写下留言{% endif %}</h2>
+  <form method="post">
+    <input name="nickname" maxlength="24" placeholder="昵称（选填）" aria-label="昵称（选填）">
+    <input name="website" hidden tabindex="-1" autocomplete="off">
+    <textarea name="body" required maxlength="500" aria-label="公开留言" placeholder="想聊点什么？"></textarea>
+    <div class="message-actions"><small>留言公开可见，昵称留空将显示为匿名访客。</small><button disabled>发布留言</button></div>
+    <p role="status"></p>
+  </form>
+  <div class="message-actions"><strong>大家的留言</strong><button type="button" id="refreshMessages">刷新</button></div>
+  <p id="loadStatus" aria-live="polite"></p>
+  <div id="threads"></div>
+  <button type="button" id="olderMessages" hidden>继续加载</button>
+  <noscript>请启用 JavaScript 查看和发布留言。</noscript>
+</div>
+<script defer src="/js/messages.js"></script>

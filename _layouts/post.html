@@ -3,6 +3,7 @@ layout: default
 ---
 
 
+{% if page.math or content contains '$' or content contains '\(' %}
 <!-- mathjax config similar to math.stackexchange -->
 
 <script type="text/x-mathjax-config">
@@ -33,64 +34,53 @@ layout: default
 
 
 
-<script type="text/javascript"
-   src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+<script defer type="text/javascript"
+   src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
 </script>
-<!-- latex公式支持代码 end -->
+{% endif %}
 
 <!-- 代码高亮设置 begin 
 <link rel="stylesheet" href="/css/pygments-default.css">
  代码高亮设置 end -->
 
 
-<article class="post-container post-container--single" itemscope itemtype="http://schema.org/BlogPosting">
-  <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
-    <div class="post-meta" style="color:#C3C3C3;border-bottom-width: 1px;border-bottom-style: dashed;padding-bottom: 0px;padding-top: 5px;">
-      <img src="/images/calendar.png" width="20px" style="vertical-align:text-top;"/> 
-      <time datetime="{{page.date | date: date_to_xmlschema}}" itemprop="datePublished" class="post-meta__date date">{{page.date | date: "%F"}}</time> | 
-         
-     <span><!--span id="busuanzi_container_page_pv"-->
-  	 阅读：<span id="busuanzi_value_page_pv"></span>次
-	 </span>
-    </p>
-    </div>
-  </header>
-
-  <section class="post">
-
-    {{ content }}
-  </section>
-</article>
-
-
-<hr><br/><br/>
-{% include dashang1.html %}
-{% include new-old.html %}
-
-<br/>
-
-
-<head>
-    <meta charset="UTF-8">
-    <title>Valine - A simple comment system based on Leancloud.</title>
-    <!--Leancloud 操作库:-->
-    <!--script src="//cdn1.lncld.net/static/js/3.0.4/av-min.js"></script-->
-    <script src="//code.bdstatic.com/npm/leancloud-storage@4.12.0/dist/av-min.js"></script>
-
-    <!--Valine 的核心代码库:-->
-    <!--script src="/Valine-1.1.8/dist/Valine.min.js"></script-->
-    <script src="//unpkg.com/valine@latest/dist/Valine.min.js"></script>
-
-
-</head>
-
+<progress id="progress" max="1" value="0" aria-label="阅读进度"></progress>
+<div class="prose">
+  <h1>{{ page.title | escape }}</h1>
+  <div class="row">
+    {% if page.pinned %}置顶{% else %}{{ page.date | date: "%F" }}{% endif %}
+    {% include duration.html entry=page %}
+    <span id="busuanzi_container_page_pv" style="display:none">阅读 <span id="busuanzi_value_page_pv"></span> 次</span>
+  </div>
+  <div class="reader">
+    <button id="toc" hidden>目录</button>
+    <button id="smaller" aria-label="缩小字号">A−</button>
+    <button id="larger" aria-label="增大字号">A+</button>
+    <button id="resume" hidden>继续阅读</button>
+    <button id="up">回到顶部 ↑</button>
+  </div>
+  <dialog id="chapters"><button class="close">关闭 ×</button><strong>文章目录</strong></dialog>
+  <dialog id="zoom"><button class="close">关闭 ×</button><img alt=""></dialog>
+  <div id="story">
+  {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' | replace: 'https://robotkang.cc/', 'https://robotedu.cc/' }}
+  </div>
+  {% assign found = 0 %}
+  {% for other in site.posts %}
+    {% if other.url != page.url and other.tags contains page.tags.first %}
+      {% if found == 0 %}<h2>延伸阅读</h2>{% endif %}
+      <a class="entry" href="{{ other.url }}">{{ other.title | escape }}</a>
+      {% assign found = found | plus: 1 %}
+      {% if found == 3 %}{% break %}{% endif %}
+    {% endif %}
+  {% endfor %}
+  {% include dashang1.html %}
+  {% include new-old.html %}
+</div>
 <!--VPN广告-->
 <!--<a href="https://p.comworld.club/?aff=Q" target="_blank"><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/banner.jpg" width="100%" height="auto" alt="photos" display="block"/></a>-->
 
 <!--Google广告-->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7648908799310520"
-     crossorigin="anonymous"></script>
+
 <!-- 文章尾部 -->
 <ins class="adsbygoogle"
      style="display:block"
@@ -104,28 +94,3 @@ layout: default
 
 <br/>
 <p></p>
-<!--评论-->
-   <div class="comment"></div>
-    
-    <script>
-        new Valine({
-            // AV 对象来自上面引入av-min.js(老司机们不要开车➳♡゛扎心了老铁)
-            av: AV, 
-            el: '.comment', // 
-            app_id: 'JDVYYFMr1UFSl4srOgHY5Uks-MdYXbMMI', // 这里填写上面得到的APP ID
-            app_key: '9y0CKp1BEkveutixsUOYjfDJ', // 这里填写上面得到的APP KEY
-            placeholder: 'ヾﾉ≧∀≦)o来啊，快活啊哈!', // [v1.0.7 new]留言框占位提示文字
-            avatar:'wavatar',
-            path:window.location.pathname,
-            guest_info:['nick','mail','link'] ,
-            pageSize:10,
-            serverURLs: 'https://api.robotkang.cc',
-        });
-    </script>
-
-
-
-
-
-
-

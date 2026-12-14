@@ -1,0 +1,2 @@
+{% assign length = include.entry.content | strip_html | strip_newlines | size %}
+<span>约 {{ length | plus: 349 | divided_by: 350 | at_least: 1 }} 分钟</span>

@@ -1,0 +1,14 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for page in site.pages %}
+  {% if page.layout == 'page' or page.home %}
+    {% unless page.url == '/404.html' %}<url><loc>{{ page.url | replace: 'index.html', '' | absolute_url | xml_escape }}</loc></url>{% endunless %}
+  {% endif %}
+{% endfor %}
+{% for post in site.posts %}
+  <url><loc>{{ post.url | absolute_url | xml_escape }}</loc></url>
+{% endfor %}
+</urlset>

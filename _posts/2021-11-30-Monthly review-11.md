@@ -6,7 +6,7 @@ description: "月度总结"
 tag: 总结
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/211130.html">原文地址：https://robostkang.cc/211130.html </a>
 </h6>                           
 
@@ -28,7 +28,7 @@ tag: 总结
 
 希望我的 60 岁，也能够像 Funky 老师那样，激情四射，活力十足。           
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/posts/20211130/20211112buyiband.jpg" width="100%" height="auto" alt="photos"/>            
+<img src="/images/posts/b708e2989bad6a5df22e.webp" width="100%" height="auto" alt="photos"/>            
 
 ### 斜视矫正手术                 
 

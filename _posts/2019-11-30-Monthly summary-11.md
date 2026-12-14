@@ -6,7 +6,7 @@ description: "总结"
 tag: 总结
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/191130.html">原文地址：https://robotkang.cc/191130.html</a>
 </h6>           
 
@@ -61,7 +61,7 @@ Life is a tragedy when seen in close-up, but a comedy in long-shot. -- Charlie C
 
 团建的两天时间，累并快乐着~   
  
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/%E5%A4%8D%E7%9B%98%E4%B8%A8Monthly%20summary-11%E6%9C%88.jpg" width="660" height="405" alt="photos"/>   
+<img src="/images/posts/36a70da7138ac6aadec4.jpeg" width="660" height="405" alt="photos"/>   
 
 ### 工作           
 

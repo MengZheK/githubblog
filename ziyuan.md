@@ -11,29 +11,29 @@ title: <a class="styles_title__7fgHH">资源「USEFUL LINKS」 </a>
 <h3> Personal Website</h3>     
 <p>   
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/%E9%85%8D%E8%89%B2%E5%99%A8.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/710d292c1cfb5a4ff284.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="/college/" target="_blank" style="text-decoration:none">大学|四年</a>- 记青春年华. &emsp;
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/%E4%BC%98%E7%95%8C%E7%BD%91.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/f3a73473f1febc010200.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="/time machine/" style="color:#DC143C" target="_blank" style="text-decoration:none">微语</a>- Time Machine &emsp;
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/Colorfavs.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/ef2e09859c356476d155.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://www.yuque.com/docs/share/62c23bdd-bfd1-4839-9b13-e58beabe9d86" style="color:#DC143C" target="_blank" style="text-decoration:none">强身健体</a>-  FLAG    
 
 &emsp;
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/%E6%B1%82%E5%AD%97%E4%BD%93.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/65c6f018ad48cf0b07a0.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="http://wiki.robotkang.cc" target="_blank" style="text-decoration:none" > Robotkang's Wiki </a>个人维基百科库，还未整理！    
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/app%E8%A7%84%E8%8C%83.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/2e4b1b1f01fbc32b9566.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://www.yuque.com/docs/share/2c78732f-f9ea-4a4c-bbcd-c0e1692646a3" target="_blank" style="text-decoration:none">个人书单📚</a>
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/app%E8%A7%84%E8%8C%83.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/2e4b1b1f01fbc32b9566.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://www.yuque.com/docs/share/46e60a9f-f9bb-430b-9b6d-8a9c099cbe62" target="_blank" style="text-decoration:none">影视杂谈</a>&emsp;
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/%E9%85%8D%E8%89%B2%E5%99%A8.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/710d292c1cfb5a4ff284.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://travelkang.fun" target="_blank" style="text-decoration:none" > Travelkang </a> 个人旅行站点 (๑′ᴗ‵๑)Ｉ Lᵒᵛᵉᵧₒᵤ❤ &emsp;  
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/Colorfavs.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/ef2e09859c356476d155.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://mengzhek.github.io/hayatolab/" target="_blank" style="text-decoration:none" > HayatoLab </a> Ｉ Lᵒᵛᵉᵧₒᵤ &emsp; 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/Colorfavs.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/ef2e09859c356476d155.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://mengzhek.github.io/webstack/" target="_blank" style="text-decoration:none" > WebStack </a> 个人导航站  
 &emsp; 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/Colorfavs.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/ef2e09859c356476d155.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://kk.robotkang.cc/Movie&TV.html" target="_blank" style="text-decoration:none" > 影视&书单 </a> 
 
 <h1><a style="color:#272727" target="_blank" class="styles_title__7fgHH"> 足迹「Footmark」</a>  </h1>
@@ -47,7 +47,7 @@ title: <a class="styles_title__7fgHH">资源「USEFUL LINKS」 </a>
 <h3> Some useful/beautiful web </h3>   
 <p>
 <a href="https://robotkang.cc/77101.html" target="_blank">资料库</a>- 我的资料库&emsp;
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/log_yuan.png" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
+<img src="/images/posts/45243b52cd5a1b5dd151.gif" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://niceneo.com/?rc=rxzyuip5" style="color:#DC143C" target="_blank">梯子[VPN]</a>- 可访问Google的东东 &emsp;
 <a href="http://daohang.lusongsong.com/" target="_blank">博客大全</a>- Blog&emsp;
 <a href="http://www.sysmini.com" target="_blank">极简系统</a>- 最纯净的系统下载平台       
@@ -95,7 +95,7 @@ Markdown语法参考链接:<a href="https://www.zybuluo.com/mdeditor" target="_b
 <h1><a href="/photos/"  style="color:#272727" target="_blank" class="styles_title__wvZvf"> 相册「Photos」</a>  </h1>
 </p>
 
-<a href="/photos/" target="_blank"><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/tupian.png" width="100%" height="auto" alt="photos" display="block"/></a>
+<a href="/photos/" target="_blank"><img src="/images/posts/2bb51ac1c7ce87e314b0.webp" width="100%" height="auto" alt="photos" display="block"/></a>
 </p>
  
   
@@ -108,7 +108,7 @@ Markdown语法参考链接:<a href="https://www.zybuluo.com/mdeditor" target="_b
 <a href="http://www.jq22.com/demo/jquery-jfcz20160830/"  target="_blank" >见缝插针</a>-看你过得了多少关..&emsp;
 
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/0000002.webp" wwidth="100%" height="auto" alt="photos"/>
+<img src="/images/posts/c78d7fa95b02a234e2c7.webp" wwidth="100%" height="auto" alt="photos"/>
 
 	<html>
 	<head>

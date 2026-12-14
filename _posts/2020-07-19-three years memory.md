@@ -6,7 +6,7 @@ description: "总结"
 tag: 总结
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/20719.html">原文地址：https://robotkang.cc/20719.html</a>
 </h6>           
 
@@ -44,7 +44,7 @@ tag: 总结
 
 2019.04.08，入职优必选。体量更大的一家公司，公司架构与 MK 不一样，我适应了好一段时间，进入这家公司后我的工作内容又多了一项：赛事运营，并不轻松，也很有挑战性，举办了几场大的赛事，经历了很多事情，也见识到了不同的人。19 年，忙碌又充实~            
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/2020-07-19_133038.png" width="719" height="408" alt="photos"/>            
+<img src="/images/posts/803f23a2cee1211d851d.webp" width="719" height="408" alt="photos"/>            
 
 2020.01.21，武汉疫情爆发。对 2020 年本是满怀期待，现实却让人如此意外，紧张的气氛一时间笼罩在华夏大地。2003 年非典时期的我还小，对于传染病并不了解，17 年后的今天传染病再次出现，我体会到了它的可怕。          
 

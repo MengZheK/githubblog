@@ -1,0 +1,6 @@
+{% assign preview = include.post.content %}
+{% if preview contains '版权声明' and preview contains '</h6>' %}
+{% assign notice = preview | split: '</h6>' | first %}
+{% assign preview = preview | remove_first: notice %}
+{% endif %}
+{{ preview | strip_html | strip_newlines | strip | truncate: include.limit | escape_once }}

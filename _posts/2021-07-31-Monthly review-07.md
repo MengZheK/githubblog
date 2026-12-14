@@ -6,7 +6,7 @@ description: "月度总结"
 tag: 总结
 ---   
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/21731.html">原文地址：https://robostkang.cc/21731.html </a>
 </h6>                           
 
@@ -21,7 +21,7 @@ tag: 总结
 
 由于深圳机场疫情的原因，我和一位同事是坐了 7 个小时的高铁到的重庆，途径广西、贵州，一路上也看到了很多的风景，上次到贵州贵阳还是大学的时候参见机器人比赛去的，路上最让我记忆尤新的是桂林的山，当时火车经过的时候我就在想这些山是怎么形成的呀，那么平坦的土地上有着一座座山包，还挺高，初看，眼前一亮，不得不感叹自然的神奇。         
 
-<img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/202107.jpg" width="748" height="380" alt="photos"/> 
+<img src="/images/posts/e1e18ddad7f92eb248b4.jpeg" width="748" height="380" alt="photos"/> 
 
 到了重庆主城后，连着吃了几顿火锅串串，过足了嘴瘾，不过肚子不太好受，后面我们就到了合川，周六日商场活动结束后，和同事小转了一下这座坐落于嘉陵江畔的钓鱼城，依山傍水，还是蛮安逸的。        
 

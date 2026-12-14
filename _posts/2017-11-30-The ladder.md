@@ -8,7 +8,7 @@ tags: 生活
 
 
 
-<h6><img src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/icon/copyright.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
+<h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
 <a target="_blank" href="https://robotkang.cc/171130.html">原文地址：https://robotkang.cc/171130.html </a>
 </h6>
 ![上网][1]
@@ -51,7 +51,7 @@ tags: 生活
 
 
 
-  [1]: https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/image/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91.png
+  [1]: /images/posts/98aab619f10d37d4d888.webp
  
   [4]: https://i.sihua.me/?u=9831
   [5]: https://agneo.co/?rc=rxzyuip5
