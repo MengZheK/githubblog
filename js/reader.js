@@ -91,3 +91,18 @@
   })
   update()
 })()
+
+const supportPanel = document.getElementById('support-panel')
+document.getElementById('support').onclick = () => supportPanel.showModal()
+supportPanel.onclick = event => {
+  if (event.target === supportPanel) supportPanel.close()
+}
+
+// Collapse legacy manual indentation without changing code samples.
+for (const paragraph of document.querySelectorAll('#story p')) {
+  for (const node of paragraph.childNodes) {
+    if (node.nodeType === Node.TEXT_NODE && /[\u2003\u3000]{6,}/.test(node.data)) {
+      node.data = node.data.replace(/[\u2003\u3000]{6,}/g,'　　')
+    }
+  }
+}

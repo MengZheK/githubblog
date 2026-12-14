@@ -1,9 +1,14 @@
-
-
-<div class="reward">
-	<div class="reward-button">赏 <span class="reward-code">
-		<span class="alipay-code"> <img class="alipay-img wdp-appear" src="/dsimg/alipayimg.jpg"><b>支付宝打赏</b> </span>
-		<span class="wechat-code"> <img class="wechat-img wdp-appear" src="/dsimg/weipayimg.jpg"><b>微信打赏</b> </span> </span>
-	</div>
-	<p class="reward-notice">如果文章对你有帮助，欢迎点击上方按钮打赏作者</p>
+<div class="thanks">
+  <button id="support" aria-haspopup="dialog">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21 3 12C-2 5 7 0 12 6c5-6 14-1 9 6Z"/></svg>
+    赞赏作者
+  </button>
 </div>
+<dialog id="support-panel" aria-labelledby="support-title">
+  <form method="dialog"><button class="close" aria-label="关闭赞赏">×</button></form>
+  <strong id="support-title">谢谢你的支持</strong>
+  <div class="codes">
+    <figure><img loading="lazy" src="/dsimg/weipayimg.jpg" alt="微信赞赏二维码"><figcaption>微信</figcaption></figure>
+    <figure><img loading="lazy" src="/dsimg/alipayimg.jpg" alt="支付宝赞赏二维码"><figcaption>支付宝</figcaption></figure>
+  </div>
+</dialog>

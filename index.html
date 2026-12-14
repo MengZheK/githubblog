@@ -54,11 +54,11 @@ home: true
       </article>
     {% endunless %}
   {% endfor %}
-  <footer>
+  <nav class="pagination" aria-label="文章列表分页">
     {% if paginator.previous_page %}<a href="{{ paginator.previous_page_path }}#blog">← 上一页</a>{% endif %}
-    <span>{{ paginator.page }} / {{ paginator.total_pages }} · {{ paginator.total_posts }} 篇</span>
+    <span>{{ paginator.page }} / {{ paginator.total_pages }}<small> · {{ paginator.total_posts }} 篇</small></span>
     {% if paginator.next_page %}<a href="{{ paginator.next_page_path }}#blog">下一页 →</a>{% endif %}
-  </footer>
+  </nav>
 </div>
 <div id="results" hidden>
   <p role="status"></p>

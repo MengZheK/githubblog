@@ -64,16 +64,22 @@ layout: default
   <div id="story">
   {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' | replace: 'https://robotkang.cc/', 'https://robotedu.cc/' }}
   </div>
+  {% include dashang1.html %}
   {% assign found = 0 %}
   {% for other in site.posts %}
     {% if other.url != page.url and other.tags contains page.tags.first %}
-      {% if found == 0 %}<h2>延伸阅读</h2>{% endif %}
-      <a class="entry" href="{{ other.url }}">{{ other.title | escape }}</a>
+      {% if found == 0 %}<section class="related"><h2>延伸阅读</h2>{% endif %}
+      <a href="{{ other.url }}">
+        <i aria-hidden="true">0{{ found | plus: 1 }}</i>
+        <span>{{ other.title | escape }}</span>
+        <small>{% if other.pinned %}置顶{% else %}{{ other.date | date: "%Y.%m.%d" }}{% endif %}</small>
+        <b aria-hidden="true">↗</b>
+      </a>
       {% assign found = found | plus: 1 %}
       {% if found == 3 %}{% break %}{% endif %}
     {% endif %}
   {% endfor %}
-  {% include dashang1.html %}
+  {% if found > 0 %}</section>{% endif %}
   {% include new-old.html %}
 </div>
 <!--VPN广告-->
