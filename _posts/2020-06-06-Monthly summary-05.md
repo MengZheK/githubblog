@@ -40,7 +40,7 @@ tag: 总结
 
 第三站是去了<a style="color:#a510eb;text-decoration:none">潘家园</a>🚕，古物爱好者的聚集地，我们也是过来寻找一下当年胡八一他们在潘家园的那种感觉。查验身份，入院，满眼望去，各种陶瓷佛珠，琳琅满目，像极了批发市场，也相当的商业化了，心中难免有些落差。园子不是很大，从东看到西，按照种类划分区域，各个摊位前，草草数眼，离去，走马观花的看了一圈，便告便了潘家园。            
 
-北京游记🚩：<a href="https://travelkang.fun/ " target="_blank"> https://travelkang.fun/ </a>                
+北京游记🚩：<a href="https://travel.robotedu.cc/" target="_blank"> https://travel.robotedu.cc/</a>                
 
 ### Others                   
 

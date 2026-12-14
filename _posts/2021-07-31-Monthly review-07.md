@@ -37,7 +37,7 @@ tag: 总结
 
 - 游记 07丨东海仙境-平潭.上篇：<a href="https://robotedu.cc/21713.html" target="_blank">https://robotedu.cc/21713.html</a>             
 - 游记 08丨面朝大海-平潭.下篇：<a href="https://robotedu.cc/21714.html" target="_blank">https://robotedu.cc/21714.html</a>           
-- 旅行图集 TravelKang：<a href="https://travelkang.fun/" target="_blank">https://travelkang.fun/</a>           
+- 旅行图集 TravelKang：<a href="https://travel.robotedu.cc/" target="_blank">https://travel.robotedu.cc/</a>           
 
 平潭之行结束后，又到福清市出差一周支持商场活动，也去福耀玻璃园区转了一转，就此按下不表。             
 

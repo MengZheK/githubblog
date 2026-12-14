@@ -1,990 +1,284 @@
-﻿<html>
-
-<head>
-	<meta charset="utf-8">
-	<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
-	<meta name="viewport" content="width=device-width initial-scale=1"/>
-	<!--<meta name="viewport" content="width=device-width,height=device-height,inital-scale=1.0,maximum-scale=1.0,user-scalable=no;">-->
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	<meta name="apple-mobile-web-app-status-bar-style" content="black">
-	<meta name="format-detection" content="telephone=no">
-
-        <!--Leancloud 操作库:-->
-        <script src="//cdn1.lncld.net/static/js/3.0.4/av-min.js"></script>
-        <!--Valine 的核心代码库:-->
-        <script src='//unpkg.com/valine/dist/Valine.min.js'></script>
-
-
-	<title>亢志军-Robotkang-大学|四年</title>
-
-	<link rel="icon" type="image/png" href="/images/favicon.png" />
-	<link href="/images/favicon.png" rel="shortcut icon" type="image/png">
-
-	<link rel="stylesheet" href="css/styles2.css" type="text/css" media="screen" />
-
-
-
-	<link href="css/styles.css" type="text/css" media="all" rel="stylesheet" />
-	<link rel="stylesheet" href="css/style.css">
-	<link rel="stylesheet" type="text/css" href="css/history.css">
-	<script type="text/javascript" src="js/jquery.js"></script>
-	<script type="text/javascript" src="js/jquery.mousewheel.js"></script>
-	<script type="text/javascript" src="js/jquery.easing.js"></script>
-	<script type="text/javascript" src="js/history.js"></script>
-
-	<!--top-->
-	<link href="css/top.css" rel="stylesheet" type="text/css" />
-	<script src="js/jquery.js?v=1.83.min" type="text/javascript"></script>
-	<script src="js/top.js"></script>
-
-
-
-	<style>
-		p {
-			color: #fff;
-			font-size: 1.3em;
-			text-shadow: 0 0 10px #529DFF;
-		}
-	</style>
-	<style type="text/css">
-		#thenceThen {
-			font-size: 3.5em;
-			color: #fff;
-			text-shadow: 0 0 10px #529DFF;
-		}
-
-		#tt_bg {
-			font-size: 3.5em;
-			color: #fff;
-			text-shadow: 0 0 10px #529DFF;
-		}
-	</style>
-	<script type="text/javascript" language="javascript">
-		function thenceThen(timespan) {
-			var date1 = new Date(timespan);
-			var totalSecs = (new Date() - date1) / 1000;
-			var days = Math.floor(totalSecs / 3600 / 24);
-			var hours = Math.floor((totalSecs - days * 24 * 3600) / 3600);
-			var mins = Math.floor((totalSecs - days * 24 * 3600 - hours * 3600) / 60);
-			var secs = Math.floor((totalSecs - days * 24 * 3600 - hours * 3600 - mins * 60));
-			document.getElementById("thenceThen").innerText = days + "天" + hours + "小时" + mins + "分钟" + secs + "秒";
-		}
-		var clock;
-		window.onload = function () {
-			clock = self.setInterval("thenceThen('2017/06/24')", 500);
-		}
-	</script>
-
-	<!-- Meta information -->
-	<meta charset="utf-8">
-
-	<title>Estro - jQuery Ken Burns &amp; swipe effect slider plugin - by pixelentity - Example 1</title>
-	<meta name="keywords" content="" />
-	<meta name="description" content="" />
-	<meta name="robots" content="index, follow" />
-	<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE" />
-
-	<!-- favicon & idevice homepage thumb -->
-	<link rel="shortcut icon" href="favicon.jpg">
-
-	<!-- google font -->
-	<link href='http://fonts.googleapis.com/css?family=Droid+Sans:bold|Droid+Sans' rel='stylesheet' type='text/css'>
-
-
-	<!-- main stylesheets -->
-
-
-	<link rel="stylesheet" href="css/960.css" />
-
-	<link rel="stylesheet" href="css/skin.min.css" />
-
-
-	<!-- import jQuery -->
-	<script type="text/javascript" src="js/jquery-1.5.2.min.js"></script>
-	<script type="text/javascript" src="js/preview.js"></script>
-
-	<script type="text/javascript" src="js/jquery.pixelentity.kenburnsSlider.min.js"></script>
-
-	<!--specify size of slider-->
-	<style>
-		.peKenBurns {
-			width: 920px;
-			height: 450px;
-		}
-	</style>
-
-	<script>
-		jQuery(function ($) {
-			$(".peKenBurns").peKenburnsSlider({ externalFont: true })
-		})
-		// for google fonts, handle captions sizing only after fonts are loaded
-		jQuery(window).load(function () {
-			$(".peKenBurns").each(function () {
-				$(this).data("peKenburnsSlider").fontsLoaded()
-			})
-		})
-	</script>
-
-
-
-
-
-
-
-</head>
-
-<body>
-	<div class="wrap about_page" id="wrap" style="overflow:auto;">
-		<div class="wrapper">
-			<div class="header">
-				<div class="head">
-
-					<div class="nav_box">
-						<ul class="nav_list" id="nav_list">
-							<li>
-								<a href="javascript:void(0)" onclick="play()" id="playbtn" class="btn_sound" title="单击关闭音乐"></a>
-							</li>
-							<li><a href="https://robotedu.cc" target="_blank">主页</a></li>
-							<li><a href="https://robotedu.cc/liuyan" target="_blank">留言</a></li>
-						</ul>
-						<span class="ic_line" id="h_line"></span>
-					</div>
-				</div>
-			</div>
-
-			<div class="events_sec" id="events_sec">
-				<div class="content">
-					<!--top-->
-					<div style="display: none;" id="rocket-to-top">
-						<div style="opacity:0;display: block;" class="level-2"></div>
-						<div class="level-3"></div>
-					</div>
-					<!--top end-->
-
-					<div align="center">
-						<p>
-							<h1><strong> 我们已从文理毕业了: </strong></h1>
-						</p>
-						<div id="thenceThen"></div>
-					</div>
-
-
-
-					<div class="events_list">
-						<div id="history">
-							<div class="title">
-								<p>班级成长史</p>
-								<div id="circle">
-									<div class="cmsk"></div>
-									<div class="circlecontent">
-										<div thisyear="2017" class="timeblock">
-											<span class="numf"></span>
-											<span class="nums"></span>
-											<span class="numt"></span>
-											<span class="numfo"></span>
-											<div class="clear"></div>
-										</div>
-										<div class="timeyear">YEAR</div>
-									</div>
-									<a href="https://robotedu.cc" class="clock"></a>
-								</div>
-							</div>
-
-							<div style="height:450px;" id="content">
-								<ul style="height:500px;" class="list">
-									<li style="margin-top:-110px;">
-										<div class="liwrap">
-											<div class="lileft">
-											</div>
-
-											<li>
-												<div class="liwrap">
-													<div class="lileft">
-														<div class="date">
-															<span class="year">2013</span>
-															<span class="md">09.05</span>
-														</div>
-													</div>
-
-													<div class="point"><b></b></div>
-
-													<div class="liright">
-														<div class="histt"><a href="#">相聚文理</a></div>
-														<div class="hisct">怀着对青春美好的憧憬，怀着对未来无限的展望，我们从五湖四海聚到了文理。从那一刻起，我们30个人的名字，就化为了同一个符号——机电2班</div>
-													</div>
-												</div>
-											</li>
-											<li>
-												<div class="liwrap">
-													<div class="lileft">
-														<div class="date">
-															<span class="year">2014</span>
-															<span class="md">09.12</span>
-														</div>
-													</div>
-
-													<div class="point"><b></b></div>
-
-													<div class="liright">
-														<div class="histt"><a href="#">初入大二</a></div>
-														<div class="hisct">看着过去大二的我们，总会让我想起现在的自己，当时觉得未来离自己很遥远，尽管手里没有任何有分量的砝码，但却毫无理由的足够勇敢。这勇敢，超越诸多的物质，所以很多时候，我们始终相信未来</div>
-													</div>
-												</div>
-											</li>
-											<li>
-												<div class="liwrap">
-
-													<div class="lileft">
-														<div class="date">
-															<span class="year">2015</span>
-															<span class="md">09.07</span>
-														</div>
-													</div>
-
-													<div class="point"><b></b></div>
-
-													<div class="liright">
-														<div class="histt"><a href="#">步入大三</a></div>
-														<div class="hisct">大三的我们，在自己的小世界里，畅想过，努力过，彷徨过，偶尔也会放慢脚步，问问自己：“ 现在的我，还记得当时的理想吗？”</div>
-													</div>
-												</div>
-											</li>
-											<li>
-												<div class="liwrap">
-													<div class="lileft">
-														<div class="date">
-															<span class="year">2017</span>
-															<span class="md">06.24</span>
-														</div>
-													</div>
-
-													<div class="point"><b></b></div>
-
-													<div class="liright">
-														<div class="histt"><a href="#">我们毕业了...</a></div>
-														<div class="hisct">这一年，我们毕业了，没有太多的豪言壮语，没有太多的信誓旦旦~ 有人说，再多各自牛B的时光，也比不上一起傻B的岁月。你，同意么？</div>
-													</div>
-												</div>
-											</li>
-
-
-										</div>
-									</li>
-								</ul>
-
-							</div>
-						</div>
-
-
-					</div>
-				</div>
-			</div>
-
-
-			<div class="wage_sec" id="wage_sec">
-				<div class="content">
-
-					<h3 class="tt_bg">机械电子工程二班</h3>
-					<p>&#12288;&#12288;重庆-永川-重庆文理学院[CUAS]&#12288;&#12288;机电工程学院/机器人工程学院&#12288;&#12288;成员：30人&#12288;&#12288;辅导员：练晓娟（185-8071-9519） </p><br/>
-					<p>
-						&#12288;&#12288;班级荣誉：重庆文理学院先进班集体
-					</p><br/>
-					<p>&#12288;&#12288;因为缘分，我们相聚；因为缘分，我们相知。不管在多少年后，都要记得，有那样一群人，一起疯，一起闹，那样的年纪，那样的欢笑。请永远记得，我的青春岁月里曾有你同行。愿我们历经风帆，归来仍是如初少年！</p>
-					<br/><br/><br/>
-				</div>
-			</div>
-
-
-			<audio id="audios" controls="true" autoplay="autoplay" class="audio" style="display:none;"></audio>
-
-			<script>
-				var url = ["", ""];
-				var num = GetRandomNum(0, url.length - 1);
-				document.getElementById("audios").src = "https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/music/biyeji.mp3" + url[num];
-				function GetRandomNum(Min, Max) {
-					var Range = Max - Min;
-					var Rand = Math.random();
-					return (Min + Math.round(Rand * Range));
-				}
-
-				function play() {
-					var div = document.getElementById('playbtn');
-					var obj = document.getElementById("audios");
-					if (obj.paused) {
-						obj.play();
-						div.setAttribute("class", "btn_sound");
-					} else {
-						obj.pause();
-						div.setAttribute("class", "btn_sound btn_no_sound");
-					}
-
-				}
-			</script>
-			<script src="js/canvas-nest.min.js"></script>
-
-
-			<div class="wage_sec" id="wage_sec">
-
-				<div id="annotation">
-					<div id="wrapper" class="container_16">
-
-
-						<!--start peKenBurns slider-->
-						<div class="peKenBurns peNoJs" data-autopause="image" data-thumb="enabled" data-mode="kb" data-controls="always" data-shadow="enabled"
-						 data-logo="enabled">
-
-							<div class="peKb_active" data-delay="5" data-thumb="img/thumbs/kb_01.jpg">
-								<img src="img/kb_01.jpg" alt="Banner Image 1" />
-								<h1>班级户外活动集体照—观音山公园</h1>
-							</div>
-
-							<!-- lazy loading active -->
-							<div data-delay="5" data-thumb="img/thumbs/kb_00.jpg">
-								<img src="img/blank.png" data-src="img/kb_00.jpg" alt="Banner Image 1" /></a>
-								<h1>班级户外活动照—观音山公园</h1>
-							</div>
-
-							<!-- lazy loading active -->
-							<div data-delay="5" data-thumb="img/thumbs/kb_02.jpg">
-								<img src="img/blank.png" data-src="img/kb_02.jpg" alt="Banner Image 1" />
-								<h1>2017班级毕业照-重庆文理学院</h1>
-							</div>
-
-							<!-- lazy loading active -->
-							<div data-delay="5" data-thumb="img/thumbs/kb_03.jpg">
-								<img src="img/blank.png" data-src="img/kb_03.jpg" alt="Banner Image 1" />
-								<h1>2017班级毕业照-重庆文理学院</h1>
-							</div>
-
-							<!-- lazy loading active -->
-							<div data-delay="5" data-thumb="img/thumbs/kb_04.jpg">
-								<img src="img/blank.png" data-src="img/kb_04.jpg" alt="Banner Image 1" /></a>
-								<h1>2017班级毕业照-重庆文理学院</h1>
-							</div>
-
-							<!-- lazy loading active -->
-							<div data-delay="5" data-thumb="img/thumbs/kb_05.jpg">
-								<img src="img/blank.png" data-src="img/kb_05.jpg" alt="Banner Image 1" />
-								<h1>某某节课-重庆文理学院 </h1>
-							</div>
-
-							<!-- lazy loading active -->
-							<div data-delay="5" data-thumb="img/thumbs/kb_06.jpg">
-								<img src="img/blank.png" data-src="img/kb_06.jpg" alt="Banner Image 1" />
-								<h1>2017班级毕业照-重庆文理学院</h1>
-							</div>
-
-						</div>
-						<!--end peKenBurns slider -->
-
-
-					</div>
-
-					<!--end menu wrapper-->
-
-				</div>
-				<!--end wrapper-->
-			</div>
-			<!--end annotation-->
-
-
-
-			<div class="wage_sec" id="wage_sec">
-				<div class="content">
-					<br/><br/>
-
-
-					<h1 id="tt_bg" align="center">班级成员</h1>
-
-					<br/><br/><br/>
-				</div>
-			</div>
-
-
-			<div class="wage_sec" id="wage_sec">
-				<div class="content">
-					<div class="case-content">
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/1.jpg" alt="学习LOS" height=100 width=100></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>邓思敏</h3>
-											<p><strong>201318034034</strong>
-												<p>重庆-合川</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/2.jpg" alt="学习" height=200 width=220></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>房芳</h3>
-											<p><strong>201318034035</strong>
-												<p>陕西-咸阳</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/3.png" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>谢克新</h3>
-											<p><strong>201318034037</strong>
-												<p>重庆-北碚</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/4.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>隆江</h3>
-											<p><strong>201318034038</strong>
-												<p>重庆-丰都</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/5.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>刘准</h3>
-											<p><strong>201318034039</strong>
-												<p>湖南-张家界</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/6.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>赵培超</h3>
-											<p><strong>201318034040</strong>
-												<p>河北-邯郸</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/7.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>谌宏凯</h3>
-											<p><strong>2013180340342</strong>
-												<p>贵州-咸阳</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/8.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>戴开远</h3>
-											<p><strong>201318034043</strong>
-												<p>重庆-璧山</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/9.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>张硕果</h3>
-											<p><strong>201318034044</strong>
-												<p>重庆-沙坪坝</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/10.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>古靖城</h3>
-											<p><strong>201318034045</strong>
-												<p>重庆-忠县</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/11.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>韦钰柱</h3>
-											<p><strong>201318034046</strong>
-												<p>陕西-宝鸡</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/12.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>闫睿明</h3>
-											<p><strong>201318034047</strong>
-												<p>新疆-乌鲁木齐</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/13.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>周胜付</h3>
-											<p><strong>201318034048</strong>
-												<p>重庆-巫溪</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/14.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>金琦</h3>
-											<p><strong>201318034049</strong>
-												<p>江西-丰城</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/15.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>彭江云</h3>
-											<p><strong>201318034050</strong>
-												<p>重庆-云阳</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/16.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>亢志军</h3>
-											<p><strong>201318034051</strong>
-												<p>内蒙-乌兰察布</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/17.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>吴旭盛</h3>
-											<p><strong>201318034052</strong>
-												<p>山西-运城</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/18.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>王勇涛</h3>
-											<p><strong>201318034053</strong>
-												<p>云南-曲靖</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/19.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>王东琼</h3>
-											<p><strong>201318034054</strong>
-												<p>重庆-巫溪</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/20.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>谢泽</h3>
-											<p><strong>201318034055</strong>
-												<p>重庆-南川</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/21.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>张自伟</h3>
-											<p><strong>201318034056</strong>
-												<p>福建-漳州</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/22.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>冉杰</h3>
-											<p><strong>201318034057</strong>
-												<p>重庆-石柱</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/23.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>易柯</h3>
-											<p><strong>201318034058</strong>
-												<p>广西-柳州</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/24.jpg" alt="学习" height=200 width=160></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>伍邱平</h3>
-											<p><strong>201318034060</strong>
-												<p>重庆-开县</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/25.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>王继伟</h3>
-											<p><strong>201318034061</strong>
-												<p>重庆-垫江</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/26.jpg" alt="学习" height=200 width=300></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>郭洪志</h3>
-											<p><strong>201318034062</strong>
-												<p>重庆-渝中</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/27.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>李宗轩</h3>
-											<p><strong>201318034063</strong>
-												<p>四川-广安</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/28.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>胡雄方</h3>
-											<p><strong>201318034064</strong>
-												<p>四川-乐山</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-
-
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/29.jpg" alt="学习" height=200 width=500></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>姜昌林</h3>
-											<p><strong>201318034065</strong>
-												<p>重庆-璧山</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<div class="case-item">
-							<div class="ih-item circle effect1">
-								<a href="https://robotedu.cc/liuyan/">
-									<div class="spinner"></div>
-									<div class="img"><img src="images/30.jpg" alt="学习" height=200 width=200></div>
-									<div class="info">
-										<div class="info-back">
-											<h3>陈威</h3>
-											<p><strong>201318034066</strong>
-												<p>重庆-奉节</p>
-										</div>
-									</div>
-								</a>
-							</div>
-						</div>
-
-					</div>
-
-					<div style="text-align:center;margin:0px 0; font:normal 14px/24px 'MicroSoft YaHei';">
-
-					</div>
-
-
-				</div>
-			</div>
-
-			<div class="wage_sec" id="wage_sec">
-				<div class="content">
-					<br/><br/>
-					<h1 id="tt_bg" align="center">毕业留念视频</h1><br/>
-
-					<div align="center">&nbsp;
-						<iframe src="//player.bilibili.com/player.html?aid=67543425&cid=117103274&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" quality='high' width='1000' height='500' align='middle'> </iframe>
-						<!-- <embed src='https://www.bilibili.com/video/av67543425/' allowFullScreen='true' quality='high' width='1000' height='500' align='middle' allowScriptAccess='always' type='application/x-shockwave-flash'></embed>-->
-					</div>
-
-					<br/><br/><br/>
-				</div>
-			</div>
-
-			<!-- 评论 -->
-
-			<div class="wage_sec" style="color:#000000">
-
-				<div class="content" >
-
-					<h1 id="tt_bg" align="center">班级留言板</h1>
-
-					<br/>
-
-					
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Valine - A simple comment system based on Leancloud.</title>
-    <!--Leancloud 操作库:-->
-    <script src="//code.bdstatic.com/npm/leancloud-storage@4.12.0/dist/av-min.js"></script>
-    <!--Valine 的核心代码库:-->
-    <script src="//unpkg.com/valine@latest/dist/Valine.min.js"></script>
-</head>
-<body>
-    <div class="comment"></div>
-        <script>
-        new Valine({
-            // AV 对象来自上面引入av-min.js(老司机们不要开车➳♡゛扎心了老铁)
-            av: AV, 
-            el: '.comment', // 
-            app_id: 'JDVYYFMr1UFSl4srOgHY5Uks-MdYXbMMI', // 这里填写上面得到的APP ID
-            app_key: '9y0CKp1BEkveutixsUOYjfDJ', // 这里填写上面得到的APP KEY
-            placeholder: 'ヾﾉ≧∀≦)o来啊，快活啊哈!', // [v1.0.7 new]留言框占位提示文字
-            avatar:'wavatar',
-            path:window.location.pathname,
-            guest_info:['nick','mail','link'] ,
-            pageSize:10,
-            serverURLs: 'https://jdvyyfmr.api.lncldglobal.com',
-        });
-    </script>
-</body>
-</html>				
-
-					<br/>
-
-				</div>
-
-			</div>
-
-			<!-- 评论 -->
-
-			<div class="wage_sec" id="wage_sec">
-				<div class="content"><br/><br/>
-					<div align="center">
-						<HR width="80%" color=#987cb9 SIZE=3 />
-					</div>
-					<!-- color颜色，size大小 -->
-					<br/>
-
-					<div align="center">
-						<h2>Copyright &copy; 2017-2022.Robotkang. All rights reserved.</h2>
-					</div>
-					<br/><br/><br/>
-				</div>
-			</div>
-
-
-			<div class="wage_sec" id="wage_sec">
-				<div class="content">
-					<script>
-						(function (i, s, o, g, r, a, m) { i["DaoVoiceObject"] = r; i[r] = i[r] || function () { (i[r].q = i[r].q || []).push(arguments) }, i[r].l = 1 * new Date(); a = s.createElement(o), m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; a.charset = "utf-8"; m.parentNode.insertBefore(a, m) })(window, document, "script", ('https:' == document.location.protocol ? 'https:' : 'http:') + "//widget.daovoice.io/widget/c9a69f6a.js", "daovoice")
-
-						daovoice('init', {
-							app_id: "c9a69f6a"
-						});
-						daovoice('update');
-					</script>
-
-
-				</div>
-			</div>
-		</div>
-	</div>
-</body>
-
-</html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>大学四年 · Robotkang</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f7f1;color:#223a32;font:16px/1.85 "Microsoft YaHei",sans-serif}a,button,input{color:inherit;text-decoration:none;font:inherit}button,summary{cursor:pointer}button{border:0;background:none}main{width:min(1080px,91%);margin:auto}nav,footer,.bar,section>header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav,footer{padding:24px 0;font-size:14px}nav b{font:bold italic 24px Georgia}a:hover,summary:hover{color:#986326}.hero{background:linear-gradient(90deg,#0a251fe6,#10382c33),var(--photo) center 42%/cover;color:white;padding:clamp(24px,6vw,72px);border-radius:26px}h1,h2,h3,p,figure{margin:0}h1{font:bold clamp(44px,7vw,82px)/1.4 Georgia,SimSun,serif;letter-spacing:.03em}.hero small{color:#ffe5b1;letter-spacing:.15em}.hero p{font-size:15px}.bar{margin:22px 0}.bar a,.bar button,input{padding:8px 16px;border-radius:30px;font-size:14px;background:white;border:1px solid #d9e1d7}input{max-width:100%;min-width:0}.bar .active,.bar button:hover,.bar a:hover{background:#245246;color:white}section{margin:32px 0}h2,summary{font-size:23px;font-weight:bold}small,time{font-size:13px;color:#627367}time{font-variant-numeric:tabular-nums}.years,.photos,.people{display:grid;gap:14px;margin:18px 0;grid-template-columns:repeat(2,minmax(0,1fr))}article{padding:23px;background:white;border-radius:18px;overflow-wrap:anywhere}article time{color:#925f2c}article h3{margin:4px 0 8px}article p{font-size:15px}
+.photos{grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.photos button{grid-column:span 3;position:relative;aspect-ratio:4/3;min-width:0;overflow:hidden;border-radius:14px;padding:0;background:#203c33}
+.photos button:nth-child(-n+3){grid-column:span 4;aspect-ratio:3/2}
+.photos img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;transition:transform .3s}
+.photos button:hover img{transform:scale(1.035)}
+.photos span{position:absolute;inset:auto 0 0;padding:32px 12px 10px;background:linear-gradient(transparent,#081e1cba);color:white;text-align:left;font-size:13px;line-height:1.5}
+iframe{width:100%;aspect-ratio:16/9;border:none;border-radius:18px;background:#233932}dialog{border:0;max-width:94vw;padding:12px;border-radius:18px;color:inherit}dialog::backdrop{background:#091a18e0}dialog img{max-width:88vw;max-height:75vh;display:block}dialog .bar{margin:10px 0 0}.mem{max-width:820px;margin:auto}.mem .hero{background:linear-gradient(95deg,#102c32eb,#26453680),var(--photo) center/cover}.mem article{margin:0 0 18px 26px;position:relative}.mem article:before{content:"";position:absolute;left:-33px;top:30px;width:12px;height:12px;border-radius:50%;background:#ca8c4f;box-shadow:0 0 0 6px #f7f7f1}.mem section{border-left:2px solid #dbe1d6;margin-left:6px}.mem article p{margin:8px 0;line-height:2}.mem article img{max-width:100%;height:auto;border-radius:10px}.mem .bar{position:sticky;top:0;background:#f7f7f1f5;padding:12px 0;z-index:2}.mem .bar button{padding:7px 12px}footer{border-top:1px solid #d7dfd6}audio{max-width:100%;height:42px} @media(max-width:660px){.years{grid-template-columns:1fr}.photos{grid-template-columns:repeat(2,1fr)}.mem input{width:100%}.mem article{margin-left:17px;padding:18px}.mem article:before{left:-24px}.bar{gap:6px}.hero p{font-size:13px}.bar a{padding:7px 10px}.mem .bar button{padding:6px 10px}.mem .bar{margin:8px auto}nav b{font-size:20px}} 
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(26px,5vw,56px);background:linear-gradient(95deg,#102d29e8,#122e2888 55%,#122e2812),var(--photo) center 46%/cover}
+.hero h1{letter-spacing:.08em;font-size:clamp(38px,6vw,72px);margin:10px 0 0}
+.counter{margin-top:30px;border-top:1px solid #ffffff50;width:max-content;max-width:100%;padding-top:15px;font-size:13px;letter-spacing:.08em;color:#ffedc9}
+#days{display:flex;align-items:baseline;gap:6px;letter-spacing:0}
+#days b{font:500 clamp(22px,3.2vw,42px)/1.45 Georgia,serif;font-variant-numeric:tabular-nums;color:#fff;width:2ch;text-align:center}
+#days b:first-child{width:auto}
+#days b+b{margin-left:8px}
+.hero+.bar{float:left;justify-content:flex-start;margin:0;min-height:84px;gap:6px}
+.soundtrack{margin:0;min-height:84px;justify-content:flex-end}
+.soundtrack audio{width:min(250px,100%)}
+section{clear:both;margin:24px 0 54px;scroll-margin-top:20px}
+h2{font: bold 27px/1.6 SimSun,serif;letter-spacing:.06em}
+h2:before{content:"";display:inline-block;width:5px;height:21px;background:#bf8a48;border-radius:4px;margin-right:12px;vertical-align:-2px}
+.years{grid-template-columns:repeat(4,1fr);gap:22px}
+.years article{border-radius:0;border-top:1px solid #bdcfc5;padding:16px 0 0;position:relative;background:none}
+.years article:before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:#447565;box-shadow:0 0 0 4px #e2ece4}
+.years article p{color:#4c5c54}
+.photos button{overflow:hidden;gap:3px;color:#52675e}
+.photos img{transition:filter .2s}
+.photos button:hover img{filter:brightness(1.08)}
+
+
+
+
+
+[hidden]{display:none!important}
+@media(max-width:960px){.years{grid-template-columns:repeat(2,1fr)}.hero+.bar{float:none;min-height:auto;margin:18px 0}.soundtrack{min-height:auto;justify-content:space-between}}
+@media(max-width:690px){.years{grid-template-columns:1fr}.soundtrack audio{width:68%}.hero+.bar a{font-size:13px;padding:6px 9px}.counter{margin-top:22px}#days{gap:4px}#days b+b{margin-left:3px}#find{width:100%}}
+@media(max-width:510px){.hero{padding:24px 16px}.hero small{letter-spacing:.04em}.hero+.bar{gap:4px}.hero+.bar a{padding:6px 7px}}
+@media(max-width:760px){.photos{gap:9px;grid-template-columns:repeat(2,minmax(0,1fr))}.photos button:nth-child(n){grid-column:span 1;aspect-ratio:4/3}.photos button:first-child{grid-column:1/-1;aspect-ratio:16/9}.photos span{font-size:12px;padding:24px 8px 7px}}
+
+/* Class directory */
+.people{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.people figure{display:flex;align-items:center;gap:clamp(12px,1.4vw,18px);padding:8px;background:#fffefa;border:1px solid #e1e5db;border-radius:18px;box-shadow:0 2px 4px #21392e06;transition:border-color .2s,box-shadow .2s}
+.people figure:hover{border-color:#98b3a6;box-shadow:0 4px 14px #133b2d10}
+.people img{flex:none;width:clamp(108px,10.5vw,126px);aspect-ratio:1;height:auto;object-fit:cover;object-position:50% 35%;border-radius:12px;background:#e7ede6}
+.people figcaption{min-width:0;flex:1;padding-right:8px;line-height:1.4}
+.people b{display:block;font-size:19px;letter-spacing:.06em}
+.people .sid{display:block;color:#68776f;font:13px/1.5 Consolas,monospace;letter-spacing:.025em;margin:4px 0 9px}
+.people small{display:inline-flex;align-items:center;gap:5px;background:#eaf2ec;color:#365e4d;border-radius:7px;padding:4px 8px;font-size:12px}
+.people small:before{content:"";width:6px;height:6px;flex:none;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:1.5px solid #628975}
+@media(max-width:935px){.people{grid-template-columns:repeat(2,minmax(0,1fr))}.people img{width:clamp(108px,15vw,124px)}}
+@media(max-width:610px){
+.people{gap:10px}
+.people figure{display:block;padding:7px 7px 10px;border-radius:15px}
+.people img{display:block;width:100%;height:clamp(114px,35vw,174px);border-radius:10px}
+.people figcaption{padding:8px 2px 0}
+.people b{font-size:16px}
+.people .sid{font-size:12px;margin:2px 0 5px}
+.people small{padding:3px 6px}
+}
+
+@media(min-width:1060px){
+.people{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.people figure{display:block;padding:7px 7px 10px}
+.people img{display:block;width:100%;height:134px;object-position:50% 35%}
+.people figcaption{display:grid;grid-template-columns:auto 1fr;align-items:center;padding:9px 4px 0;gap:4px}
+.people b{font-size:16px;letter-spacing:0}
+.people small{grid-column:2;grid-row:1;justify-self:end;font-size:11px;padding:3px 5px}
+.people .sid{grid-column:1/-1;margin:0}
+}
+.page-actions{display:flex;align-items:center;gap:2px;margin-left:auto;color:#587168}
+.page-actions button{width:37px;height:37px;display:grid;place-items:center;border-radius:50%;transition:background .18s,color .18s}
+.page-actions button:hover,.page-actions button:focus-visible{background:#e5ede6;color:#204938}
+.page-actions button:disabled{opacity:.42;cursor:wait}
+.page-actions svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+#notice{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#25483f;color:white;padding:8px 18px;border-radius:20px;font-size:13px;z-index:10;text-align:center;max-width:92vw;width:max-content}
+#notice:empty{display:none}
+@media(max-width:500px){header{gap:5px}.page-actions:before{display:none}.page-actions button{width:36px;height:40px}}
+ .page-actions button{padding:0}
+#class-note{scroll-margin-top:20px;display:grid;grid-template-columns:minmax(285px,35%) 1fr;align-items:center;gap:clamp(22px,3vw,44px);padding:clamp(22px,3.3vw,42px);border-radius:20px;border:1px solid #dce4da;background:linear-gradient(110deg,#edf3ea,#fffdf7 75%);color:#23483d}
+.class-info{font-size:14px;color:#496057;line-height:1.85}
+.class-info h3{font:700 clamp(22px,2.2vw,28px)/1.45 "Songti SC",SimSun,serif;color:#193e33;letter-spacing:.04em;margin-bottom:10px}
+.class-info a{white-space:nowrap;font-variant-numeric:tabular-nums}
+.honor{display:flex;align-items:center;gap:6px;color:#885c22;font-size:13px;margin-top:14px;font-weight:600}
+.honor svg{flex:none}
+.class-letter{position:relative;padding:12px 0 12px clamp(24px,3.2vw,44px);border-left:1px solid #d1dbcb;font:17px/2.05 "Songti SC",SimSun,serif;letter-spacing:.035em}
+.class-letter:before{content:"“";position:absolute;top:-14px;left:-12px;background:#f5f6ed;color:#b2884a;font:48px/1 Georgia;height:32px}
+.class-letter strong{display:block;margin-top:10px;color:#1b5545}
+@media(max-width:800px){
+ #class-note{grid-template-columns:1fr;gap:24px;padding:22px 18px}
+ .class-letter{border:0;border-top:1px solid #d1dbcb;padding:22px 0 0;font-size:16px;line-height:1.95}
+ .class-letter:before{left:0;top:-14px;padding-right:9px}
+}
+
+.class-info .school-logo{display:block;width:min(100%,216px);height:auto;margin:0 0 17px}
+@media(max-width:800px){.class-info .school-logo{width:min(100%,190px);margin-bottom:14px}}
+
+.film-card{margin-top:12px;display:flex;align-items:center;background:#e7eee6;border-radius:16px;overflow:hidden}
+.film-cover{display:block;flex:1;min-width:0;width:0;aspect-ratio:16/9;object-fit:contain;background:#192d28}
+.film-card>div{text-align:center;padding:12px clamp(12px,3vw,42px);line-height:1.6}
+.film-card strong,.film-card small{display:block}
+.film-qr{display:block;width:clamp(112px,13vw,166px);aspect-ratio:1;margin:0 auto 6px;border-radius:8px}
+@media(max-width:650px){.film-card{display:block}.film-cover{width:100%}.film-card>div{display:grid;grid-template-columns:auto auto;justify-content:center;text-align:left;align-items:end;column-gap:18px}.film-qr{grid-row:span 2;margin:0}.film-card small{align-self:start}}
+</style></head><body id="top"><main><nav><a href="https://robotedu.cc/"><b>Robotkang.</b></a><div class="page-actions">
+<button type="button" title="分享大学四年" aria-label="分享大学四年" id="sharePage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M6 10H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-1"/></svg></button>
+<button type="button" title="生成长截图" aria-label="生成长截图" id="longShot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5q0-2 2-2h3m6 0h3q2 0 2 2v3M4 16v3q0 2 2 2h3m6 0h3q2 0 2-2v-3M12 6v12m-3-3 3 3 3-3M9 9l3-3 3 3"/></svg></button>
+</div></nav><header class="hero" style="--photo:url(img/kb_02.jpg)"><small>2013 — 2017　/　重庆文理学院</small><h1>大学四年</h1><p>机电二班　·　毕业于 2017 年 6 月 24 日</p><div class="counter"><span>距毕业已过去</span><div role="timer" id="days"><b></b>天<b></b>时<b></b>分<b></b>秒</div></div></header>
+<div class="bar"><a href="#years">四年记</a><a href="#album">班级相册</a><a href="#classmates">同学录</a><a href="#video">毕业视频</a></div>
+<div class="bar soundtrack"><small id="track">♫　毕业季</small><audio controls preload="none" aria-label="背景音乐" src="https://robotkang-1257995526.cos.ap-chengdu.myqcloud.com/music/biyeji.mp3"></audio></div>
+<section id="years"><h2>四年记</h2><div class="years"><article><time>2013.09.05</time><h3>相聚文理</h3><p>怀着对青春美好的憧憬，怀着对未来无限的展望，我们从五湖四海聚到了文理。从那一刻起，我们30个人的名字，就化为了同一个符号——机电2班</p></article>
+<article><time>2014.09.12</time><h3>初入大二</h3><p>看着过去大二的我们，总会让我想起现在的自己，当时觉得未来离自己很遥远，尽管手里没有任何有分量的砝码，但却毫无理由的足够勇敢。这勇敢，超越诸多的物质，所以很多时候，我们始终相信未来</p></article>
+<article><time>2015.09.07</time><h3>步入大三</h3><p>大三的我们，在自己的小世界里，畅想过，努力过，彷徨过，偶尔也会放慢脚步，问问自己：“ 现在的我，还记得当时的理想吗？”</p></article>
+<article><time>2017.06.24</time><h3>我们毕业了...</h3><p>这一年，我们毕业了，没有太多的豪言壮语，没有太多的信誓旦旦~ 有人说，再多各自牛B的时光，也比不上一起傻B的岁月。你，同意么？</p></article></div></section>
+<section id="album"><h2>班级相册</h2><div class="photos"><button><img loading="lazy" src="img/kb_01.jpg" alt="班级户外活动集体照—观音山公园"><span>观音山公园 · 班级合影</span></button>
+<button><img loading="lazy" src="img/kb_00.jpg" alt="班级户外活动照—观音山公园"><span>观音山公园 · 户外活动</span></button>
+<button><img loading="lazy" src="img/kb_02.jpg" alt="2017班级毕业照-重庆文理学院"><span>毕业照 · 01</span></button>
+<button><img loading="lazy" src="img/kb_03.jpg" alt="2017班级毕业照-重庆文理学院"><span>毕业照 · 02</span></button>
+<button><img loading="lazy" src="img/kb_04.jpg" alt="2017班级毕业照-重庆文理学院"><span>毕业照 · 03</span></button>
+<button><img loading="lazy" src="img/kb_05.jpg" alt="某某节课-重庆文理学院 "><span>课堂时光</span></button>
+<button><img loading="lazy" src="img/kb_06.jpg" alt="2017班级毕业照-重庆文理学院"><span>毕业照 · 04</span></button></div>
+<div id="class-note" aria-labelledby="class-title">
+  <div class="class-info">
+    <img class="school-logo" width="916" height="198" src="img/cqwu-logo.png" alt="重庆文理学院校徽与校名">
+    <h3 id="class-title">机械电子工程二班</h3>
+    <p>重庆-永川-重庆文理学院[CUAS]</p>
+    <p>机电工程学院/机器人工程学院</p>
+    <p>成员：30人</p>
+    <p>辅导员：练晓娟（<a href="tel:18580719519">185-8071-9519</a>）</p>
+    <div class="honor"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v5a6 6 0 0 1-12 0ZM6 6H2q0 6 5 6M18 6h4q0 6-5 6M12 15v5m-5 0h10"/></svg>班级荣誉：重庆文理学院先进班集体</div>
+  </div>
+  <div class="class-letter">
+    <p>因为缘分，我们相聚；因为缘分，我们相知。不管在多少年后，都要记得，有那样一群人，一起疯，一起闹，那样的年纪，那样的欢笑。请永远记得，我的青春岁月里曾有你同行。<strong>愿我们历经风帆，归来仍是如初少年！</strong></p>
+  </div>
+</div></section>
+<section id="classmates"><header><h2>同学录 <small>30 人</small></h2><input type="search" id="find" placeholder="姓名、学号或家乡" aria-label="查找同学"></header><small role="status" id="matches"></small><div class="people"><figure><img loading="lazy" src="images/1.jpg" alt="邓思敏"><figcaption><b>邓思敏</b><span class="sid">201318034034</span><small>重庆-合川</small></figcaption></figure>
+<figure><img loading="lazy" src="images/2.jpg" alt="房芳"><figcaption><b>房芳</b><span class="sid">201318034035</span><small>陕西-咸阳</small></figcaption></figure>
+<figure><img loading="lazy" src="images/3.png" alt="谢克新"><figcaption><b>谢克新</b><span class="sid">201318034037</span><small>重庆-北碚</small></figcaption></figure>
+<figure><img loading="lazy" src="images/4.jpg" alt="隆江"><figcaption><b>隆江</b><span class="sid">201318034038</span><small>重庆-丰都</small></figcaption></figure>
+<figure><img loading="lazy" src="images/5.jpg" alt="刘准"><figcaption><b>刘准</b><span class="sid">201318034039</span><small>湖南-张家界</small></figcaption></figure>
+<figure><img loading="lazy" src="images/6.jpg" alt="赵培超"><figcaption><b>赵培超</b><span class="sid">201318034040</span><small>河北-邯郸</small></figcaption></figure>
+<figure><img loading="lazy" src="images/7.jpg" alt="谌宏凯"><figcaption><b>谌宏凯</b><span class="sid">2013180340342</span><small>贵州-咸阳</small></figcaption></figure>
+<figure><img loading="lazy" src="images/8.jpg" alt="戴开远"><figcaption><b>戴开远</b><span class="sid">201318034043</span><small>重庆-璧山</small></figcaption></figure>
+<figure><img loading="lazy" src="images/9.jpg" alt="张硕果"><figcaption><b>张硕果</b><span class="sid">201318034044</span><small>重庆-沙坪坝</small></figcaption></figure>
+<figure><img loading="lazy" src="images/10.jpg" alt="古靖城"><figcaption><b>古靖城</b><span class="sid">201318034045</span><small>重庆-忠县</small></figcaption></figure>
+<figure><img loading="lazy" src="images/11.jpg" alt="韦钰柱"><figcaption><b>韦钰柱</b><span class="sid">201318034046</span><small>陕西-宝鸡</small></figcaption></figure>
+<figure><img loading="lazy" src="images/12.jpg" alt="闫睿明"><figcaption><b>闫睿明</b><span class="sid">201318034047</span><small>新疆-乌鲁木齐</small></figcaption></figure>
+<figure><img loading="lazy" src="images/13.jpg" alt="周胜付"><figcaption><b>周胜付</b><span class="sid">201318034048</span><small>重庆-巫溪</small></figcaption></figure>
+<figure><img loading="lazy" src="images/14.jpg" alt="金琦"><figcaption><b>金琦</b><span class="sid">201318034049</span><small>江西-丰城</small></figcaption></figure>
+<figure><img loading="lazy" src="images/15.jpg" alt="彭江云"><figcaption><b>彭江云</b><span class="sid">201318034050</span><small>重庆-云阳</small></figcaption></figure>
+<figure><img loading="lazy" src="images/16.jpg" alt="亢志军"><figcaption><b>亢志军</b><span class="sid">201318034051</span><small>内蒙-乌兰察布</small></figcaption></figure>
+<figure><img loading="lazy" src="images/17.jpg" alt="吴旭盛"><figcaption><b>吴旭盛</b><span class="sid">201318034052</span><small>山西-运城</small></figcaption></figure>
+<figure><img loading="lazy" src="images/18.jpg" alt="王勇涛"><figcaption><b>王勇涛</b><span class="sid">201318034053</span><small>云南-曲靖</small></figcaption></figure>
+<figure><img loading="lazy" src="images/19.jpg" alt="王东琼"><figcaption><b>王东琼</b><span class="sid">201318034054</span><small>重庆-巫溪</small></figcaption></figure>
+<figure><img loading="lazy" src="images/20.jpg" alt="谢泽"><figcaption><b>谢泽</b><span class="sid">201318034055</span><small>重庆-南川</small></figcaption></figure>
+<figure><img loading="lazy" src="images/21.jpg" alt="张自伟"><figcaption><b>张自伟</b><span class="sid">201318034056</span><small>福建-漳州</small></figcaption></figure>
+<figure><img loading="lazy" src="images/22.jpg" alt="冉杰"><figcaption><b>冉杰</b><span class="sid">201318034057</span><small>重庆-石柱</small></figcaption></figure>
+<figure><img loading="lazy" src="images/23.jpg" alt="易柯"><figcaption><b>易柯</b><span class="sid">201318034058</span><small>广西-柳州</small></figcaption></figure>
+<figure><img loading="lazy" src="images/24.jpg" alt="伍邱平"><figcaption><b>伍邱平</b><span class="sid">201318034060</span><small>重庆-开县</small></figcaption></figure>
+<figure><img loading="lazy" src="images/25.jpg" alt="王继伟"><figcaption><b>王继伟</b><span class="sid">201318034061</span><small>重庆-垫江</small></figcaption></figure>
+<figure><img loading="lazy" src="images/26.jpg" alt="郭洪志"><figcaption><b>郭洪志</b><span class="sid">201318034062</span><small>重庆-渝中</small></figcaption></figure>
+<figure><img loading="lazy" src="images/27.jpg" alt="李宗轩"><figcaption><b>李宗轩</b><span class="sid">201318034063</span><small>四川-广安</small></figcaption></figure>
+<figure><img loading="lazy" src="images/28.jpg" alt="胡雄方"><figcaption><b>胡雄方</b><span class="sid">201318034064</span><small>四川-乐山</small></figcaption></figure>
+<figure><img loading="lazy" src="images/29.jpg" alt="姜昌林"><figcaption><b>姜昌林</b><span class="sid">201318034065</span><small>重庆-璧山</small></figcaption></figure>
+<figure><img loading="lazy" src="images/30.jpg" alt="陈威"><figcaption><b>陈威</b><span class="sid">201318034066</span><small>重庆-奉节</small></figcaption></figure></div></section>
+<section id="video"><header><h2>毕业留念视频</h2><a href="https://www.bilibili.com/video/av67543425/">在哔哩哔哩打开 ↗</a></header><iframe loading="lazy" title="毕业留念视频" src="https://player.bilibili.com/player.html?aid=67543425&amp;cid=117103274&amp;page=1&amp;autoplay=0" allowfullscreen></iframe></section>
+<dialog><img alt=""><div class="bar"><button>上一张</button><button>关闭</button><button>下一张</button></div></dialog><footer><a href="https://robotedu.cc/liuyan">去留言板 ↗</a><a href="#top">回到顶部 ↑</a></footer></main><script>
+const $=s=>document.querySelector(s),dialog=$('dialog'),photos=[...document.querySelectorAll('.photos img')]
+const start=Date.parse('2017-06-24T00:00:00+08:00')
+const digits=document.querySelectorAll('#days b')
+function tick(){
+ const t=Math.floor((Date.now()-start)/1000)
+ const values=[Math.floor(t/86400),Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60]
+ digits.forEach((node,i)=>node.textContent=String(values[i]).padStart(2,'0'))
+}
+tick()
+setInterval(tick,1000)
+document.addEventListener('visibilitychange',tick)
+let i=0
+function show(n){i=(n+photos.length)%photos.length;$('dialog img').src=photos[i].src;$('dialog img').alt=photos[i].alt;if(!dialog.open)dialog.showModal()}
+photos.forEach((im,n)=>im.parentNode.onclick=()=>show(n))
+document.querySelectorAll('dialog button').forEach((b,n)=>b.onclick=()=>n===1?dialog.close():show(i+n-1))
+dialog.onkeydown=e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)}
+$('#find').oninput=e=>{
+ const term=e.target.value.trim()
+ let n=0
+ document.querySelectorAll('.people figure').forEach(f=>{
+ f.hidden=!f.textContent.includes(term)
+ if(!f.hidden)n++
+ })
+ $('#matches').textContent=term?'找到 '+n+' 位同学':''
+}
+const music=$('audio')
+music.onerror=()=>{$('#track').textContent='♫　毕业季 · 原曲暂时无法加载'}</script><div role="status" id="notice"></div><script>
+;(()=>{
+const notice=document.getElementById('notice')
+let timer
+function tell(msg){clearTimeout(timer);notice.textContent=msg;timer=setTimeout(()=>notice.textContent='',3000)}
+document.getElementById('sharePage').onclick=async()=>{
+  const url='https://robotedu.cc/college/'
+  if(navigator.share){
+    try{await navigator.share({title:'Robotkang · 大学四年',url});return}
+    catch(e){if(e.name==='AbortError')return}
+  }
+  try{await navigator.clipboard.writeText(url);tell('大学四年链接已复制')}
+  catch{prompt('复制大学四年链接',url)}
+}
+async function inlineImage(src){
+  if(src.startsWith('data:'))return src
+  const response=await fetch(src)
+  if(!response.ok)throw Error('image')
+  const blob=await response.blob()
+  return new Promise((resolve,reject)=>{
+    const reader=new FileReader()
+    reader.onload=()=>resolve(reader.result)
+    reader.onerror=reject
+    reader.readAsDataURL(blob)
+  })
+}
+async function capture(){
+  await document.fonts.ready
+  const width=document.documentElement.clientWidth
+  const copy=document.body.cloneNode(true)
+  copy.querySelectorAll('script,#notice,.page-actions').forEach(n=>n.remove())
+  const sheet=document.querySelector('style').textContent
+  const style=document.createElement('style')
+  style.textContent=sheet+' body{width:'+width+'px;background:#f7f7f1} .hero{--photo:url('+await inlineImage(document.querySelector('.hero').style.getPropertyValue('--photo').slice(4,-1).replace(/["']/g,''))+')!important}'
+  copy.querySelectorAll('dialog,audio,#video header a').forEach(el=>el.remove())
+  const film=document.createElement('div')
+  film.className='film-card'
+  film.innerHTML='<img class="film-cover" src="img/graduation.jpg" alt="毕业留念视频封面"><div><img class="film-qr" src="img/film-qr.png" alt="视频二维码"><strong>扫码观看</strong><small>哔哩哔哩</small></div>'
+  copy.querySelector('#video iframe').replaceWith(film)
+  copy.querySelector('.soundtrack').remove()
+  copy.querySelector('.hero + .bar').style.float='none'
+  copy.prepend(style)
+  await Promise.all([...copy.querySelectorAll('img')].map(async img=>{img.loading='eager';img.src=await inlineImage(img.src)}))
+  copy.querySelector('input').setAttribute('value',document.querySelector('input').value)
+  // Measure the exported layout after removing media and controls.
+  await Promise.all([...copy.querySelectorAll("img")].map(img=>img.decode().catch(()=>{})))
+  const signature=copy.querySelector('footer')
+  signature.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:6px;padding:10px 0 12px;color:#63786e;font:12px/1.5 Arial,sans-serif;border-top:1px solid #dbe2da'
+  signature.innerHTML='<span style="letter-spacing:.025em">robotedu.cc/college</span><span style="font:italic 13px Georgia,serif;color:#77877c">2013 — 2017</span>'
+  copy.querySelector('#video').style.marginBottom='14px'
+  const probe=document.createElement('div')
+  probe.style.cssText='position:fixed;top:0;left:0;visibility:hidden;pointer-events:none;width:'+width+'px'
+  const measure=copy.querySelector('main').cloneNode(true)
+  probe.append(measure)
+  document.body.append(probe)
+  let height
+  try{
+    const bounds=measure.getBoundingClientRect()
+    height=Math.ceil(bounds.height)
+
+  }finally{probe.remove()}
+  const markup=new XMLSerializer().serializeToString(copy)
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'"><foreignObject width="100%" height="100%">'+markup+'</foreignObject></svg>'
+  const image=new Image()
+  image.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)
+  await image.decode()
+  const totalHeight=height
+  const ratio=Math.min(2,14000/totalHeight,Math.sqrt(15000000/(width*totalHeight)))
+  const canvas=document.createElement('canvas')
+  canvas.width=Math.floor(width*ratio);canvas.height=Math.floor(totalHeight*ratio)
+  const ctx=canvas.getContext('2d')
+  const contentHeight=Math.floor(height*ratio)
+  ctx.fillStyle='#f7f7f1'
+  ctx.fillRect(0,0,canvas.width,canvas.height)
+  ctx.drawImage(image,0,0,canvas.width,contentHeight)
+  return new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('png')),'image/png'))
+}
+const button=document.getElementById('longShot')
+button.onclick=async()=>{
+  button.disabled=true
+  tell('正在生成长截图…')
+  try{
+    const blob=await capture()
+    const a=document.createElement('a')
+    a.href=URL.createObjectURL(blob);a.download='Robotkang-大学四年.png'
+    document.body.append(a);a.click();a.remove()
+    setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+    tell('长截图已生成')
+  }catch(e){tell('生成失败，请刷新页面后重试')}
+  finally{button.disabled=false}
+}
+})()
+</script></body></html>
