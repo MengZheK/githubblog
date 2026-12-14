@@ -7,7 +7,7 @@ tag: 总结
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/21531.html">原文地址：https://robostkang.cc/21531.html </a>
+<a target="_blank" href="https://robotedu.cc/21531.html">原文地址：https://robostkang.cc/21531.html </a>
 </h6>                           
 
 讲真，回过头来写 5 月份的流水账，好多事情都记不起来了，五一五天乐，都不知道乐在哪儿了，所以说总结性的文章得及时写，害~        

@@ -7,7 +7,7 @@ tag:  技术
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/17410.html">原文地址：https://robotkang.cc/17410.html</a>
+<a target="_blank" href="https://robotedu.cc/17410.html">原文地址：https://robotedu.cc/17410.html</a>
 </h6>
 这个小项目是之前在学校实验室做的，已成功运行，现在把相关的资料记录下来，便于日后察阅。         
 
@@ -159,7 +159,7 @@ tag:  技术
 下面进行Kinect的代码编写，我采用的是processing软件（最好使用低版本的），使用前需要安装Kinect驱动`OpenNI_NITE_Installer-win32-0.27`和kinect的链接库`SimpleOpenNI-0.27`<a href="https://code.google.com/p/simple-openni/downloads/list" target="_blank">下载地址</a>。         
 
 下载SimpleOpenNI这个库需要翻墙下载，具体方法可看我这篇文章：
-<a href="https://robotkang.cc/2017/11/The-ladder/" target="blank">如何高效且优雅的翻墙</a>             
+<a href="https://robotedu.cc/2017/11/The-ladder/" target="blank">如何高效且优雅的翻墙</a>             
 
  解压驱动包，首先安装`OpenNI`，然后安装`SensorKinect`，最后Sensor全部安装完成以后，重启电脑。将你的Kinect连接上电脑插好电源，可以通过查看控制面板中的设备管理器，检查你的电脑是否已 经识别`Kinect`。      
  

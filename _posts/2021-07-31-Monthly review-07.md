@@ -7,7 +7,7 @@ tag: 总结
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/21731.html">原文地址：https://robostkang.cc/21731.html </a>
+<a target="_blank" href="https://robotedu.cc/21731.html">原文地址：https://robostkang.cc/21731.html </a>
 </h6>                           
 
 2021，牛年，下半年的第一个月已经结束，由于“懒”，前面几个月的月记都没有写，但是终究还是会补上的，那么就先从 7 月份往前回顾吧，呼哈~ 🛴       
@@ -35,8 +35,8 @@ tag: 总结
 
 本福州直行结束就要返回深圳了，但我打开地图查看周围，平潭岛，早有耳闻，不远，遂临时决定调休两日，去浪它一波。就这样将回深车票退掉，改签平潭。下面是我平潭几日的游记，点击跳转查看：                 
 
-- 游记 07丨东海仙境-平潭.上篇：<a href="https://robotkang.cc/21713.html" target="_blank">https://robotkang.cc/21713.html</a>             
-- 游记 08丨面朝大海-平潭.下篇：<a href="https://robotkang.cc/21714.html" target="_blank">https://robotkang.cc/21714.html</a>           
+- 游记 07丨东海仙境-平潭.上篇：<a href="https://robotedu.cc/21713.html" target="_blank">https://robotedu.cc/21713.html</a>             
+- 游记 08丨面朝大海-平潭.下篇：<a href="https://robotedu.cc/21714.html" target="_blank">https://robotedu.cc/21714.html</a>           
 - 旅行图集 TravelKang：<a href="https://travelkang.fun/" target="_blank">https://travelkang.fun/</a>           
 
 平潭之行结束后，又到福清市出差一周支持商场活动，也去福耀玻璃园区转了一转，就此按下不表。             

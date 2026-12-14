@@ -7,7 +7,7 @@ tag: 总结
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/20930.html">原文地址：https://robotkang.cc/20930.html </a>
+<a target="_blank" href="https://robotedu.cc/20930.html">原文地址：https://robotedu.cc/20930.html </a>
 </h6>                    
 
 得，老话常谈，时间过得着实很快，2020年的九月份已经过完了，回顾一下✨                

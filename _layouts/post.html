@@ -62,7 +62,7 @@ layout: default
   <dialog id="chapters"><button class="close">关闭 ×</button><strong>文章目录</strong></dialog>
   <dialog id="zoom"><button class="close">关闭 ×</button><img alt=""></dialog>
   <div id="story">
-  {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' | replace: 'https://robotkang.cc/', 'https://robotedu.cc/' }}
+  {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
   </div>
   {% include dashang1.html %}
   {% assign found = 0 %}

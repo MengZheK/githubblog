@@ -7,7 +7,7 @@ tag: 总结
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/20719.html">原文地址：https://robotkang.cc/20719.html</a>
+<a target="_blank" href="https://robotedu.cc/20719.html">原文地址：https://robotedu.cc/20719.html</a>
 </h6>           
 
 2017.07.19-2020.07.19， 正好工作三年整，借此记录一下自己的工作&生活历程。           
@@ -40,7 +40,7 @@ tag: 总结
 
 2019.03.28，从 Makeblock 离职，我对它的评价是：这是一家很酷的公司。浓厚的创客文化，时常令我想念。                   
 
-2019.04.01-2019.04.06，进行了一场说走就走的旅行：昆明-大理，旅游日记可以看我的博客：<a href="https://robotkang.cc/tags" target="_blank" style="text-decoration:none" > 旅行系列 </a>                     
+2019.04.01-2019.04.06，进行了一场说走就走的旅行：昆明-大理，旅游日记可以看我的博客：<a href="https://robotedu.cc/tags" target="_blank" style="text-decoration:none" > 旅行系列 </a>                     
 
 2019.04.08，入职优必选。体量更大的一家公司，公司架构与 MK 不一样，我适应了好一段时间，进入这家公司后我的工作内容又多了一项：赛事运营，并不轻松，也很有挑战性，举办了几场大的赛事，经历了很多事情，也见识到了不同的人。19 年，忙碌又充实~            
 

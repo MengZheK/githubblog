@@ -255,3 +255,11 @@ dialog::backdrop{background:#061016a8;backdrop-filter:blur(5px)}
 .article-ad ins[data-ad-status="unfilled"]{display:none!important}
 .article-ad:has(ins[data-ad-status="filled"]){margin:44px 0;padding:16px 0 24px;border-block:1px solid var(--line)}
 .article-ad:has(ins[data-ad-status="filled"]):before{content:"广告";display:block;text-align:center;color:var(--gray);font-size:12px;letter-spacing:.15em;margin-bottom:12px}
+.music-box{padding:16px;margin:22px 0;border-radius:18px;border:1px solid var(--line);background:color-mix(in srgb,var(--link) 5%,var(--paper))}
+.music-row{display:flex;align-items:center;gap:8px}
+.music-row select{min-width:0;flex:1;font:inherit;font-size:15px;color:var(--ink);background:var(--paper);padding:8px;border-radius:10px;border:1px solid var(--line)}
+.music-row button{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--paper)}
+.music-box audio{display:block;width:100%;margin:12px 0 6px}
+.music-box details,.music-box [role=status]{font-size:13px;color:var(--gray)}
+.music-box summary{cursor:pointer}
+.night .music-box audio{color-scheme:dark}

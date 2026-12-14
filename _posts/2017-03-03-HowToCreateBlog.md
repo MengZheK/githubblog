@@ -7,7 +7,7 @@ tag: 技术
 
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/1733.html">原文地址：https://robotkang.cc/1733.html</a>
+<a target="_blank" href="https://robotedu.cc/1733.html">原文地址：https://robotedu.cc/1733.html</a>
 </h6>
 
 *本博客的搭建真是历经了千辛万苦、一步一坑啊。*
@@ -112,7 +112,7 @@ jekyll serve
 
 **2、修改域名配置文件```CNAME```**
 
-修改为你自己的域名，如：```robotkang.cc```如果没有直接清空(后面访问时,直接访问自己的github page即可）
+修改为你自己的域名，如：```robotedu.cc```如果没有直接清空(后面访问时,直接访问自己的github page即可）
 
 
 **3、修改个人文件```about.md```**
@@ -168,7 +168,7 @@ git commit -a
 git push
 ```
 
-当同步完成后，在浏览器输入你的域名，比如我的是：```robotkang.cc```，然后就能看到你的博客了。任何人都可以看到哦。   
+当同步完成后，在浏览器输入你的域名，比如我的是：```robotedu.cc```，然后就能看到你的博客了。任何人都可以看到哦。   
 
 
 

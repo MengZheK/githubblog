@@ -7,10 +7,10 @@ tag: 总结
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/20831.html">原文地址：https://robotkang.cc/20831.html </a>
+<a target="_blank" href="https://robotedu.cc/20831.html">原文地址：https://robotedu.cc/20831.html </a>
 </h6>                    
 
-7 月份没有写月度总结，工作三年期，写了一篇长文总结，回顾了这一路走来的历程，<a href="https://robotkang.cc/20719.html" target="_blank">点此跳转</a> ，那本月继续写一下发生在 8 月份的一些事情。✨           
+7 月份没有写月度总结，工作三年期，写了一篇长文总结，回顾了这一路走来的历程，<a href="https://robotedu.cc/20719.html" target="_blank">点此跳转</a> ，那本月继续写一下发生在 8 月份的一些事情。✨           
 
 ### 回家          
 

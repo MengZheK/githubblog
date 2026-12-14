@@ -1,6 +1,6 @@
 ---
 layout: page
-title: <a class="styles_title__7fgHH">资源「USEFUL LINKS」 </a>
+title: 资源「USEFUL LINKS」
 ---
 > 这是我的资源仓库，我是仓库管理员！哈哈...                
 > 大家来到此地不必约束，各取所需，各取所需哈..            
@@ -21,7 +21,7 @@ title: <a class="styles_title__7fgHH">资源「USEFUL LINKS」 </a>
 &emsp;
 
 <img src="/images/posts/65c6f018ad48cf0b07a0.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
-<a href="http://wiki.robotkang.cc" target="_blank" style="text-decoration:none" > Robotkang's Wiki </a>个人维基百科库，还未整理！    
+<span> Robotkang's Wiki （暂未开放）</span>个人维基百科库，还未整理！    
 <img src="/images/posts/2e4b1b1f01fbc32b9566.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://www.yuque.com/docs/share/2c78732f-f9ea-4a4c-bbcd-c0e1692646a3" target="_blank" style="text-decoration:none">个人书单📚</a>
 <img src="/images/posts/2e4b1b1f01fbc32b9566.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
@@ -34,7 +34,7 @@ title: <a class="styles_title__7fgHH">资源「USEFUL LINKS」 </a>
 <a href="https://mengzhek.github.io/webstack/" target="_blank" style="text-decoration:none" > WebStack </a> 个人导航站  
 &emsp; 
 <img src="/images/posts/ef2e09859c356476d155.webp" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
-<a href="https://kk.robotkang.cc/Movie&TV.html" target="_blank" style="text-decoration:none" > 影视&书单 </a> 
+<span> 影视&书单 （暂未开放）</span> 
 
 <h1><a style="color:#272727" target="_blank" class="styles_title__7fgHH"> 足迹「Footmark」</a>  </h1>
 <p>
@@ -46,7 +46,7 @@ title: <a class="styles_title__7fgHH">资源「USEFUL LINKS」 </a>
 <P>       
 <h3> Some useful/beautiful web </h3>   
 <p>
-<a href="https://robotkang.cc/77101.html" target="_blank">资料库</a>- 我的资料库&emsp;
+<a href="https://robotedu.cc/77101.html" target="_blank">资料库</a>- 我的资料库&emsp;
 <img src="/images/posts/45243b52cd5a1b5dd151.gif" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
 <a href="https://niceneo.com/?rc=rxzyuip5" style="color:#DC143C" target="_blank">梯子[VPN]</a>- 可访问Google的东东 &emsp;
 <a href="http://daohang.lusongsong.com/" target="_blank">博客大全</a>- Blog&emsp;

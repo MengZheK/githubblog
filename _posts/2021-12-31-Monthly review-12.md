@@ -15,13 +15,13 @@ tag: 总结
 	else
 	{
 		alert("Wrong");
-		location="http://robotkang.cc";
+		location="https://robotedu.cc";
 	}
 </script>
 
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/211231.html">原文地址：https://robostkang.cc/211231.html </a>
+<a target="_blank" href="https://robotedu.cc/211231.html">原文地址：https://robostkang.cc/211231.html </a>
 </h6>                           
 
 <img src="/images/posts/5fdfd5acba901b198c0a.webp" width="40%" height="40%" alt="photos"/>     

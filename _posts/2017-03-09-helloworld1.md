@@ -6,13 +6,13 @@ tag: 生活
 ---
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/17310.html">原文地址：https://robotkang.cc/17310.html</a>
+<a target="_blank" href="https://robotedu.cc/17310.html">原文地址：https://robotedu.cc/17310.html</a>
 </h6>
  ![hello world](/images/posts/b1774040b121d6f12849.webp)
 
 
 
-　　上大学后一直想搞一个属于自己的博客，16年我在阿里云买了一个域名robotkang.cc「话说域名的续费有点小贵啊..」并且用python搭了一个离线的博客之后就不了了之了「关键部署太麻烦..」。直到前几天又萌生出了搭建博客的心思，才又重新搞起。好在，经过几天的瞎搞，弄出来了。     
+　　上大学后一直想搞一个属于自己的博客，16年我在阿里云买了一个域名robotedu.cc「话说域名的续费有点小贵啊..」并且用python搭了一个离线的博客之后就不了了之了「关键部署太麻烦..」。直到前几天又萌生出了搭建博客的心思，才又重新搞起。好在，经过几天的瞎搞，弄出来了。     
 
 <p> </p> 
 

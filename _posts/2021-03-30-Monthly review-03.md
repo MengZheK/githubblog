@@ -7,7 +7,7 @@ tag: 总结
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/21331.html">原文地址：https://robotkang.cc/21331.html </a>
+<a target="_blank" href="https://robotedu.cc/21331.html">原文地址：https://robotedu.cc/21331.html </a>
 </h6>                           
 
 3 月份已随风而去，照例来记录一下 3 月份的事件。       

@@ -9,7 +9,7 @@ tag: 技术
 
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/1867.html">原文地址：https://robotkang.cc/1867.html </a>
+<a target="_blank" href="https://robotedu.cc/1867.html">原文地址：https://robotedu.cc/1867.html </a>
 </h6>
 ### Visual Studio 2010 安装
 

@@ -7,7 +7,7 @@ tag: 总结
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/21131.html">原文地址：https://robotkang.cc/21131.html </a>
+<a target="_blank" href="https://robotedu.cc/21131.html">原文地址：https://robotedu.cc/21131.html </a>
 </h6>                           
 
 在放元旦假前还是满怀期待，假期过完之后才发现我们已经进入到了新的一年，已经 2021年了，就这样，一年，十年，二十年......        

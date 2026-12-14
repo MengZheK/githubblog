@@ -7,7 +7,7 @@ tag: 总结
 ---   
 
 <h6><img src="/images/posts/010efb8ee836991a99a5.png" alt="copyright" style="display:inline;margin-bottom: -5px;" width="20" height="20"> 版权声明：本文为博主原创文章，未经博主允许不得转载。
-<a target="_blank" href="https://robotkang.cc/211130.html">原文地址：https://robostkang.cc/211130.html </a>
+<a target="_blank" href="https://robotedu.cc/211130.html">原文地址：https://robostkang.cc/211130.html </a>
 </h6>                           
 
 ### 新机上岗                         
@@ -36,7 +36,7 @@ tag: 总结
 
 以下是我的斜视手术期间的过程：          
 
-- 中山大学眼科中心斜视手术经历（含费用）：<a href="https://robotkang.cc/211117.html" target="_blank">https://robotkang.cc/211117.html</a>                          
+- 中山大学眼科中心斜视手术经历（含费用）：<a href="https://robotedu.cc/211117.html" target="_blank">https://robotedu.cc/211117.html</a>                          
 
 手术后第二天上午在医院检查完后，和文博去点都德吃了一顿。由于我的眼睛 👀 视力已恢复，就没让他和我一起回深圳，我们在广州南站分别，他回珠海，我返深圳。          
 
