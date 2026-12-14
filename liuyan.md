@@ -1,12 +1,14 @@
 ---
-layout: page
-title: 留言板「MESSAGE」
+layout: default
+title: 留言板
 comments: true 
 ---
 
-<img src="/images/posts/a156a7a1762c9c52fa22.webp" width="100%" height="auto" alt="photos"/>
-
-
+<link rel="stylesheet" href="/css/journal.css">
+<div class="journal guest">
+<header class="letterhead"><div><small>GUESTBOOK</small><h1>留言板</h1><p>花径不曾缘客扫，蓬门今始为君开。</p></div><svg viewBox="0 0 160 118" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-10 80 60)"><path fill="#fff9e7" d="M12 46 76 5l65 41v60H12Z"/><path fill="#fff" d="M28 12h98v82H28Z"/><path d="M43 30h48M43 40h63M43 50h40"/><path fill="#9bc4b2" d="M12 46 76 84l65-38v60H12Z"/><path fill="#c6dfce" d="m12 106 64-40 65 40Z"/><circle cx="76" cy="75" r="11" fill="#edaf62"/></g></svg></header>
+{% include messages.html %}
+<details class="songs"><summary>♫　留言板歌单</summary>
 <section class="music-box" aria-label="留言板音乐">
   <div class="music-row">
     <button type="button" aria-label="上一首">❮</button>
@@ -26,24 +28,11 @@ comments: true
   <details><summary>更多歌曲 · 网易云音乐</summary><a href="https://music.163.com/#/search/m/?s=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E9%99%8C%E7%94%9F%E4%BA%BA%20%E4%BB%BB%E7%84%B6" target="_blank" rel="noopener noreferrer">你好，陌生人 ↗</a>　<a href="https://music.163.com/#/song?id=22737627" target="_blank" rel="noopener noreferrer">My All ↗</a>　<a href="https://music.163.com/#/song?id=31654455" target="_blank" rel="noopener noreferrer">Victory ↗</a>　<a href="https://music.163.com/#/song?id=486188225" target="_blank" rel="noopener noreferrer">刚好遇见你 ↗</a></details>
 </section>
 <script defer src="/js/player.js?v=1214d"></script>
-
-{% include messages.html %}
-
-> 有什么话要对我说吗？             
-> 这里是你畅所欲言的地方，            
-> 可以咨询，可以交流，可以感叹，可以发飙，但不可以订外卖 、、、                
-
-<div class="text-center" style="margin-top: 15px;">
-    <img src="/images/posts/c3c4d04c64d815bbc1b2.webp" width="128" height="128" title="支付宝、微信、手机QQ扫码打赏">
+</details>
+<details class="songs"><summary>来自博主的几句话</summary>
+<p>这里是你畅所欲言的地方，可以咨询，可以交流，可以感叹，可以发飙，但不可以订外卖。</p>
+<p>我一直相信，所有的相遇都是一种缘分。能够看到这些文字，我们之间就已经产生了些不可言喻，却又令人期待的微妙联系。</p>
+<p>虽然不知文字维系的缘分会有多长。既然来了，请尽量享受 O(∩_∩)O~。</p>
+<div class="support"><img src="/images/posts/c3c4d04c64d815bbc1b2.webp" width="98" alt="赞赏二维码"><a href="/donation/">赞助光荣榜 ↗</a><a href="/dsimg/">赞赏 ↗</a></div></details>
 </div>
-
-<p>
-<img src="/images/posts/45243b52cd5a1b5dd151.gif" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
-<a href="/donation/" target="_blank" style="text-decoration:none;color:#FF4500">赞助光荣榜</a> &nbsp;&nbsp;
-<img src="/images/posts/45243b52cd5a1b5dd151.gif" width="20" height="20" alt="photos" style="display:inline;margin-bottom: -5px;"/>
-<a href="/dsimg/" style="color:#FF4500" target="_blank" style="text-decoration:none">Donation</a></p>
-<p>花径不曾缘客扫，蓬门今始为君开！
-我一直相信，所有的相遇都是一种缘分。能够看到这些文字，我们之间就已经产生了些不可言喻，却又令人期待的微妙联系。
-
-虽然不知文字维系的缘分会有多长。
-既然来了，请尽量享受O(∩_∩)O~。</p>
+<script defer src="/js/journal.js"></script>
