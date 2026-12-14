@@ -143,6 +143,3 @@
 .resources nav button{padding:7px 10px}
 .resources .maphead a,.resources .legend a{font-size:13px;color:var(--mut)}
 .resources .res-link i{color:var(--link)}
-
-
-.resources .city-index{padding:18px;border:1px solid var(--line);border-radius:18px;line-height:2.2}.city-index summary,.city-index a{color:var(--link);cursor:pointer}
