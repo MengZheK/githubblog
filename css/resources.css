@@ -5,7 +5,7 @@
 
 .resources :is(h1,h2,p){margin:0}
 
-.resources h1{line-height:1.2;font-family:Georgia,SimSun,serif}
+
 
 .resources p{color:var(--mut)}
 
@@ -48,7 +48,7 @@
 .resources .pick:first-child{background:#dcd3ff}
 .resources .pick:nth-child(2){background:#ffdfa9}
 .resources .pick:last-child{background:#bfeadf}
-.resources h1{font-size:clamp(34px,3.5vw,54px)}
+
 .resources .list{gap:12px}
 .resources .res-link{padding:16px;background:white;border:1px solid #e8e9e1;border-radius:17px;transition:.2s}
 .resources .res-link:hover{box-shadow:0 6px 18px #213d3010;transform:translateY(-2px)}

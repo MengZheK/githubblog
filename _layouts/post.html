@@ -46,6 +46,7 @@ layout: default
 
 <progress id="progress" max="1" value="0" aria-label="阅读进度"></progress>
 <div class="prose">
+  {% if page.featured %}<small class="pick">精选文章</small>{% endif %}
   <h1>{{ page.title | escape }}</h1>
   <div class="row">
     {% if page.pinned %}置顶{% else %}{{ page.date | date: "%F" }}{% endif %}

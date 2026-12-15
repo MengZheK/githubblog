@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "从零制作一个树莓派魔镜【软件篇】"
 date: 2022-04-01 
 description: "MagicMirror"

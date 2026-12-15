@@ -4,7 +4,7 @@ title: 留言板
 comments: true 
 ---
 
-<link rel="stylesheet" href="/css/journal.css">
+<link rel="stylesheet" href="/css/journal.css?v=1215v">
 <div class="journal guest">
 <header class="letterhead"><div><small>GUESTBOOK</small><h1>留言板</h1><p>花径不曾缘客扫，蓬门今始为君开。</p></div><svg viewBox="0 0 160 118" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-10 80 60)"><path fill="#fff9e7" d="M12 46 76 5l65 41v60H12Z"/><path fill="#fff" d="M28 12h98v82H28Z"/><path d="M43 30h48M43 40h63M43 50h40"/><path fill="#9bc4b2" d="M12 46 76 84l65-38v60H12Z"/><path fill="#c6dfce" d="m12 106 64-40 65 40Z"/><circle cx="76" cy="75" r="11" fill="#edaf62"/></g></svg></header>
 {% include messages.html %}

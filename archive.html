@@ -1,14 +1,26 @@
 ---
-layout: page
+layout: default
 title: 文章归档
+description: 按标签和年份浏览 Robotkang 的技术笔记、生活记录与旅行故事。
 ---
+<link rel="stylesheet" href="/css/journal.css?v=1215v">
 {% assign pins = site.posts | where: 'pinned', true %}
 {% assign normal = site.posts | where_exp: 'p', 'p.pinned != true' %}
-{% assign ordered = pins | concat: normal %}
-{% for post in ordered %}
-  {% assign year = post.date | date: "%Y" %}
-  {% if post.pinned %}{% assign year = "置顶" %}{% endif %}
-  {% if year != previous %}<h2>{{ year }}</h2>{% endif %}
-  {% assign previous = year %}
-  <a class="entry" href="{{ post.url }}"><span>{% unless post.pinned %}{{ post.date | date: "%m-%d" }}{% endunless %}</span>{{ post.title | escape }}</a>
+{% assign groups = normal | group_by_exp: 'post', "post.date | date: '%Y'" %}
+<div class="journal history" id="archive-top">
+<header><h1>文章归档</h1><small role="status">{{ site.posts.size }} 篇</small></header>
+<nav class="topics-nav" aria-label="筛选标签">
+<a href="/archive" data-topic="" aria-current="true">全部</a>
+{% for tag in site.tags %}<a href="/archive?tag={{ tag[0] | url_encode }}" data-topic="{{ tag[0] | escape }}">{{ tag[0] | escape }}</a>{% endfor %}
+</nav>
+<nav aria-label="跳转至年份" class="timeline-nav">
+{% for group in groups %}<a href="#y{{ group.name }}">{{ group.name }}</a>{% endfor %}
+</nav>
+<section><h2>置顶</h2>{% for post in pins %}<a href="{{ post.url }}" data-topics="{{ post.tags | join: '|' | escape }}"><time>★</time><span>{{ post.short_title | default: post.title | escape }}</span></a>{% endfor %}</section>
+{% for group in groups %}
+<section id="y{{ group.name }}"><h2>{{ group.name }} <small>{{ group.items.size }} 篇</small><a href="#archive-top" aria-label="返回筛选">↑</a></h2>
+{% for post in group.items %}<a href="{{ post.url }}" data-topics="{{ post.tags | join: '|' | escape }}"><time>{{ post.date | date: '%m.%d' }}</time><span>{% if post.featured %}<b class="pick">精选</b>{% endif %}{{ post.title | escape }}</span><small>{{ post.tags | first | escape }}</small></a>{% endfor %}
+</section>
 {% endfor %}
+</div>
+<script defer src="/js/archive.js?v=1215v"></script>

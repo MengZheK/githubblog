@@ -19,14 +19,35 @@ export async function onRequest({ request, clientIp }) {
   const page = params.get('page')
   if (!/^\/(liuyan|\d{3,10}\.html)$/.test(page)) return reply(400)
   const prefix = 'posts' + page + '/'
+  const replies = 'replies' + page + '/'
+  const validId = value => typeof value === 'string' && /^\d{13}-[a-f0-9]{64}$/.test(value)
   try {
     const store = getStore({name:'robotkang',consistency:'strong'})
     if (request.method === 'GET') {
       const before = params.get('before') || ''
+      const parent = params.get('parent')
+      if (parent) {
+        if (!validId(parent)) return reply(400)
+        const prefix = replies + parent + '/'
+        const {blobs} = await store.list({prefix,consistency:'strong'})
+        const keys = blobs.map(b=>b.key).filter(k=>!before || k>prefix+before).sort().slice(0,21)
+        const items = await Promise.all(keys.map(key=>store.get(key,{type:'json'})))
+        return reply(200,items.filter(Boolean))
+      }
       const {blobs} = await store.list({prefix,consistency:'strong'})
       const keys = blobs.map(item=>item.key).filter(key=>!before || key < prefix+before).sort().reverse().slice(0,21)
       const entries = await Promise.all(keys.map(key=>store.get(key,{type:'json'})))
-      return reply(200,entries.filter(Boolean))
+      const result = entries.filter(Boolean)
+      if (result.length) {
+        const {blobs} = await store.list({prefix:replies,consistency:'strong'})
+        const counts = new Map()
+        for (const item of blobs) {
+          const id = item.key.slice(replies.length).split('/')[0]
+          counts.set(id,(counts.get(id)||0)+1)
+        }
+        for (const item of result) item.replyCount = counts.get(item.id)||0
+      }
+      return reply(200,result)
     }
     if (request.method !== 'POST') return reply(405)
     if (!request.headers.get('content-type')?.startsWith('application/json')) return reply(415)
@@ -37,18 +58,24 @@ export async function onRequest({ request, clientIp }) {
     const name = input.name.trim() || '匿名访客'
     const body = input.body.trim()
     if (!body || body.length>500 || name.length>24) return reply(400)
+    const parent = input.parent
+    if (parent !== undefined) {
+      if (!validId(parent)) return reply(400)
+      if (!await store.get(prefix+parent,{type:'json'})) return reply(404)
+    }
+    const target = parent ? replies+parent+'/' : prefix
     const now = Date.now()
     const client = 'limits/' + digest(clientIp || 'unknown')
     const token = digest(input.token)
     const last = await store.get(client,{type:'json'})
     if (last && last.token !== token && now-last.created<15000) return reply(429)
-    const {blobs} = await store.list({prefix,consistency:'strong'})
+    const {blobs} = await store.list({prefix:target,consistency:'strong'})
     const existing = blobs.find(entry=>entry.key.endsWith('-'+token))
     if (existing) return reply(200)
     const created = last?.token === token ? last.created : now
     const id = created + '-' + token
     await store.setJSON(client,{created,token})
-    await store.setJSON(prefix+id,{id,created,name,body})
+    await store.setJSON(target+id,{id,created,name,body,...(parent ? {parent} : {})})
     return reply(201)
   } catch (error) {
     console.error('Guestbook storage error',error.name)

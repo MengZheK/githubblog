@@ -3,7 +3,7 @@ layout: default
 title: 关于我
 description: Robotkang 的个人介绍，关于机器人、写代码和业余生活。
 ---
-<link rel="stylesheet" href="/css/journal.css">
+<link rel="stylesheet" href="/css/journal.css?v=1215v">
 <div class="journal profile">
 <header class="profile-cover"><a href="/photos/"><img src="/images/posts/c49e22ca6516912d3129.webp" alt="打开我的相册"></a><div><small>ABOUT ME　/　关于我</small><h1>Robot<em>kang</em></h1><p>一个喜欢机器人、写代码和记录生活的 Maker。</p></div></header>
 <nav class="quick"><a href="/Mr.Kang_Developer/">我的简历 ↗</a><a href="/photos/">个人相册 ↗</a><a href="/liuyan">给我留言 ↗</a></nav>

@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "复盘丨Monthly Review-10月"
 date: 2022-10-31 
 description: "月度总结"

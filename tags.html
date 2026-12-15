@@ -1,19 +1,17 @@
 ---
-layout: default
-title: 标签
+layout: null
 ---
-<link rel="stylesheet" href="/css/journal.css">
-<div class="journal topics">
-<header><small>TOPICS　/　{{ site.tags.size }} 个主题</small><h1>标签</h1></header>
-<nav class="topics-nav" aria-label="按主题筛选">
-<a href="#all" aria-current="true">全部 <b>{{ site.posts.size }}</b></a>
-{% for tag in site.tags %}<a href="#{{ tag[0] | escape }}-ref">{{ tag[0] | escape }} <b>{{ tag[1].size }}</b></a>{% endfor %}
-</nav>
-<div class="query"><input type="search" id="findTopic" placeholder="搜索文章标题或标签" aria-label="搜索文章标题或标签"><span role="status">{{ site.posts.size }} 篇</span></div>
-<div class="papers">
-{% for post in site.posts %}<a href="{{ post.url }}" data-topics="{{ post.tags | join: '|' | escape }}"><time>{% if post.pinned %}置顶{% else %}{{ post.date | date: '%Y.%m.%d' }}{% endif %}</time><span>{{ post.title | escape }}</span><small>{{ post.tags | first | escape }}</small><i>↗</i></a>
-{% endfor %}
-</div>
-<button id="resetTopic" hidden>没有匹配的文章，清除筛选</button>
-</div>
-<script defer src="/js/journal.js"></script>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>文章归档</title><link rel="canonical" href="{{ '/archive' | absolute_url }}">
+<script>
+  const url = new URL('/archive', location.origin)
+  let tag = new URLSearchParams(location.search).get('tag')
+  try {
+    if (location.hash.endsWith('-ref')) tag = decodeURIComponent(location.hash.slice(1,-4))
+  } catch {}
+  if (tag) url.searchParams.set('tag',tag)
+  location.replace(url.href)
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/archive"></noscript>
+</head><body><a href="/archive">进入文章归档</a></body></html>
